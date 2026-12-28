@@ -107,7 +107,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2025,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,"Materials, Supplies & Equip.",35407
 2025,General Fund,Managing Director - Clean & Green,Government Operations,Personal Services,586289
 2025,General Fund,Managing Director - Clean & Green,Government Operations,Purchase of Services,1490493
-2025,General Fund,Managing Director - Clean & Green,Government Operations,"Materials, Supplies & Equip.",0
 2025,General Fund,Managing Director - Public Safety,Government Operations,Personal Services,5278006
 2025,General Fund,Managing Director - Public Safety,Government Operations,Purchase of Services,19251165
 2025,General Fund,Managing Director - Public Safety,Government Operations,"Materials, Supplies & Equip.",227976
@@ -118,7 +117,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2025,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,Personal Services,0
 2025,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,Purchase of Services,0
 2025,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,"Materials, Supplies & Equip.",0
-2025,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,"Contrib., Indemnities & Taxes",0
 2025,General Fund,Mural Arts Program,Arts & Culture,Personal Services,566756
 2025,General Fund,Mural Arts Program,Arts & Culture,Purchase of Services,3554141
 2025,General Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Personal Services,3684008
@@ -148,7 +146,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2025,General Fund,Office of Innovation and Technology,Government Operations,Personal Services,31870212
 2025,General Fund,Office of Innovation and Technology,Government Operations,Purchase of Services,66852145
 2025,General Fund,Office of Innovation and Technology,Government Operations,"Materials, Supplies & Equip.",13156557
-2025,General Fund,Office of Innovation and Technology,Government Operations,"Contrib., Indemnities & Taxes",0
 2025,General Fund,Office of Innovation and Technology,Government Operations,Payments to Other Funds,606451
 2025,General Fund,Office of Innovation and Technology - 911,Government Operations,Personal Services,1704914
 2025,General Fund,Office of Innovation and Technology - 911,Government Operations,Purchase of Services,15247205
@@ -168,7 +165,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2025,General Fund,Office of Sustainability,Government Operations,Personal Services,1668099
 2025,General Fund,Office of Sustainability,Government Operations,Purchase of Services,774766
 2025,General Fund,Office of Sustainability,Government Operations,"Materials, Supplies & Equip.",1000
-2025,General Fund,Office of Sustainability,Government Operations,"Contrib., Indemnities & Taxes",0
 2025,General Fund,Office of Sustainability,Government Operations,Payments to Other Funds,175000
 2025,General Fund,Parks and Recreation,Parks & Recreation,Personal Services,65695796
 2025,General Fund,Parks and Recreation,Parks & Recreation,Purchase of Services,12810445

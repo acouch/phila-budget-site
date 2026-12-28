@@ -43,10 +43,10 @@ DESCRIPTIONS_PATH = os.path.join(HERE, "input", "datamade", "descriptions.csv")
 
 # Each year column label maps to the source CSV (relative to output/) whose
 # ``total`` values fill that column. "2026-27" is fiscal_year 2027, "2018-19"
-# is fiscal_year 2019, etc. FY2027 is proposed; the rest are adopted.
+# is fiscal_year 2019, etc.
 YEAR_COLUMNS = [
-    ("2026-27  Estimates", "FY2027-proposed.csv"),
-    ("2025-26  Estimates", "FY2026-adopted.csv"),
+    ("2026-27  Actuals", "FY2027-adopted.csv"),
+    ("2025-26  Actuals", "FY2026-adopted.csv"),
     ("2024-25  Actuals", "FY2025-adopted.csv"),
     ("2023-24  Actuals", "FY2024-adopted.csv"),
     ("2022-23  Actuals", "FY2023-adopted.csv"),

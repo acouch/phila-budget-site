@@ -9,7 +9,7 @@ from budget_lib import DEFAULT_TAG, TAGGING_YML, load_peoples_budget_tags
 
 HERE = Path(__file__).resolve().parent
 
-# General fund overwrites the FY*.csv files; other-funds parser appends to FY2027-proposed.csv.
+# General fund overwrites the FY*.csv files; other-funds parser appends to FY2027-adopted.csv.
 # Run general-fund first so the append starts from a fresh file.
 SCRIPTS = [
     # General-fund parsers run first (in chronological order so later parsers
@@ -37,7 +37,7 @@ SCRIPTS = [
 ]
 
 PIVOTS = [
-    (HERE / "output" / "FY2027-proposed.csv", HERE / "output" / "FY2027-proposed-pivot.csv"),
+    (HERE / "output" / "FY2027-adopted.csv", HERE / "output" / "FY2027-adopted-pivot.csv"),
     (HERE / "output" / "FY2026-adopted.csv",  HERE / "output" / "FY2026-adopted-pivot.csv"),
     (HERE / "output" / "FY2025-adopted.csv",  HERE / "output" / "FY2025-adopted-pivot.csv"),
     (HERE / "output" / "FY2024-adopted.csv",  HERE / "output" / "FY2024-adopted-pivot.csv"),

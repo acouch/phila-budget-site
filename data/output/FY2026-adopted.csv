@@ -107,7 +107,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2026,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,"Materials, Supplies & Equip.",0
 2026,General Fund,Managing Director - Clean & Green,Government Operations,Personal Services,0
 2026,General Fund,Managing Director - Clean & Green,Government Operations,Purchase of Services,0
-2026,General Fund,Managing Director - Clean & Green,Government Operations,"Materials, Supplies & Equip.",0
 2026,General Fund,Managing Director - Public Safety,Government Operations,Personal Services,0
 2026,General Fund,Managing Director - Public Safety,Government Operations,Purchase of Services,0
 2026,General Fund,Managing Director - Public Safety,Government Operations,"Materials, Supplies & Equip.",0
@@ -118,7 +117,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2026,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,Personal Services,2585304
 2026,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,Purchase of Services,624300
 2026,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,"Materials, Supplies & Equip.",100000
-2026,General Fund,Neighborhood Community Action Centers,Housing & Homeless Services,"Contrib., Indemnities & Taxes",0
 2026,General Fund,Mural Arts Program,Arts & Culture,Personal Services,653245
 2026,General Fund,Mural Arts Program,Arts & Culture,Purchase of Services,4454141
 2026,General Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Personal Services,3934703
@@ -148,7 +146,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2026,General Fund,Office of Innovation and Technology,Government Operations,Personal Services,34107725
 2026,General Fund,Office of Innovation and Technology,Government Operations,Purchase of Services,73200955
 2026,General Fund,Office of Innovation and Technology,Government Operations,"Materials, Supplies & Equip.",11133602
-2026,General Fund,Office of Innovation and Technology,Government Operations,"Contrib., Indemnities & Taxes",0
 2026,General Fund,Office of Innovation and Technology,Government Operations,Payments to Other Funds,0
 2026,General Fund,Office of Innovation and Technology - 911,Government Operations,Personal Services,1908732
 2026,General Fund,Office of Innovation and Technology - 911,Government Operations,Purchase of Services,20716856
@@ -168,7 +165,6 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2026,General Fund,Office of Sustainability,Government Operations,Personal Services,2053333
 2026,General Fund,Office of Sustainability,Government Operations,Purchase of Services,1024484
 2026,General Fund,Office of Sustainability,Government Operations,"Materials, Supplies & Equip.",2500
-2026,General Fund,Office of Sustainability,Government Operations,"Contrib., Indemnities & Taxes",0
 2026,General Fund,Office of Sustainability,Government Operations,Payments to Other Funds,175000
 2026,General Fund,Parks and Recreation,Parks & Recreation,Personal Services,67057180
 2026,General Fund,Parks and Recreation,Parks & Recreation,Purchase of Services,12053442

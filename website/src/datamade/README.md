@@ -7,7 +7,7 @@ This is hastily copied / forked from the [ny-budget](https://github.com/datamade
 
 ## Building the data for Philly
 
-The data build has been moved from within this app to the `/data` folder in the root directory. Run `ub run datamade.py` to build the `budget_finished.csv` file and copy it from `data/output/datamade` to `website/src/datamade/data/phl`. All other years must be run first.
+The data build has been moved from within this app to the `/data` folder in the root directory. Run `uv run datamade.py` to build the `budget_finished.csv` file and copy it from `data/output/datamade` to `website/src/datamade/data/phl`. All other years must be run first.
 
 ## Running the site locally
 
