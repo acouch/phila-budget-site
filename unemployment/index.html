@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philly Budget Under an Unemployment Shock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f8fafc;--ink:#0f172b;--muted:#314158;--soft:#62748e;--line:#e2e8f0;--brand:#193cb9;--brand-dark:#1c398e;--link:#193cb9;--tint:#eff6ff;--dark:#0f172b;--dark-ink:#cbd5e1;--red:#b50909;--red-bg:#fef2f2;--s1:#2563eb;--s2:#fa9441;--s3:#216e1f;--s4:#00bde3;--s5:#94a3b8;--r1:#f2938c;--r2:#d83933;--r3:#b50909;--r4:#8b0a03}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Amaranth,ui-sans-serif,system-ui,sans-serif;letter-spacing:-.01em;line-height:1.15;margin:0;font-weight:700}
+h2{font-size:1.9rem;margin-bottom:.5rem}
+p{margin:0 0 1rem}
+a{color:var(--link)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:56px 0}
+.lead{font-size:1.1rem;color:var(--muted);max-width:60rem}
+.eyebrow{font-family:Amaranth,sans-serif;font-size:.95rem;letter-spacing:.02em;color:var(--brand)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ DRAFT ALERT ============ -->
+<style>
+.draft{background:#fef3c7;border-bottom:1px solid #fcd34d;color:#78350f;padding:12px 0;font-size:.95rem}
+.draft .wrap{display:flex;align-items:center;gap:12px}
+.draft svg{flex:none;width:20px;height:20px}
+.draft b{font-weight:700;letter-spacing:.02em}
+</style>
+<div class="draft" role="alert">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+    <div><b>DRAFT:</b> This is an early draft and work in progress.</div>
+  </div>
+</div>
+
+<!-- ============ SITE HEADER ============ -->
+<style>
+.site{padding:20px 0;border-bottom:1px solid var(--line)}
+.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{display:inline-block;color:var(--ink);line-height:0}
+.logo svg{height:44px;width:auto;max-width:100%}
+.site nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.site nav a{display:inline-block;border-radius:8px;padding:4px 8px;font-size:.9rem;color:var(--muted);text-decoration:none}
+.site nav a:hover{background:var(--bg2);color:var(--ink)}
+.cta{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;background:var(--brand);color:#fff!important;text-decoration:none;margin-left:8px}
+.cta:hover{background:var(--brand-dark)}
+</style>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://phillybudget.org/" aria-label="Philly Budget home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 302 59" role="img" aria-label="Philly Budget"><style>	.s0 { fill: var(--brand, #193cb9) } 	.s1 { fill: currentColor } </style><path class="s0" d="m29.62 42.8c-0.24-0.37-0.74-0.47-1.11-0.23-0.37 0.23-0.47 0.73-0.24 1.1v-0.01q1.13 1.74 2.45 3.33c0.16 0.2 0.16 0.48-0.01 0.66l-0.83 0.91v0.01c-0.17 0.19-0.46 0.22-0.67 0.07-2.12-1.52-3.92-3.43-5.29-5.63 0.63-0.19 0.72-0.29 3.38-1.81 0.89-0.51 1.55-1.32 1.88-2.29 1.38-0.45 2.31-1.85 1.86-3.33 2.42-0.83 4.93-1.1 7.63-0.84 1.06 0.1 1.21-1.49 0.15-1.58-3.01-0.29-5.81 0.03-8.51 0.99l-4.71-8.1c2.81-2.39 4.83-5.49 6.13-9.43l10.91 18.76c1.81 3.12 6.57 0.43 4.74-2.72l-3.1-5.33 0.73-0.77c0.96-1.02 1.14-2.55 0.43-3.76l-2.38-4.1c-0.7-1.22-2.13-1.84-3.5-1.51l-1.04 0.23-3.1-5.33c-1.8-3.09-6.47-0.47-4.79 2.63-1.17 4.31-3.07 7.51-5.9 9.98-2-2.13-5.78 0.21-4.53 3l-6 3.44c-1.27 0.73-1.88 2.22-1.48 3.62l-0.13 0.07c-4.07 2.33-0.53 8.46 3.56 6.12l0.12-0.07c0.84 0.84 2.07 1.16 3.21 0.82 0.67 0.8 1.62 1.32 2.66 1.46 1.53 2.67 3.62 4.97 6.13 6.77 0.87 0.62 2.08 0.5 2.8-0.3l0.83-0.91c0.7-0.78 0.72-1.95 0.05-2.75q-1.26-1.51-2.33-3.17zm4.42-29.91l11.96 20.57c0.75 1.3-1.2 2.45-1.98 1.13l-11.84-20.37c-0.98-1.7 1.16-2.55 1.86-1.33zm5.88 5.85c0.69-0.16 1.4 0.14 1.75 0.75l2.39 4.1c0.35 0.61 0.26 1.38-0.22 1.89l-0.39 0.41-4.09-7.02zm-16.15 7.32l5.6 9.65c0.77 1.33-1.23 2.51-2.02 1.16l-5.6-9.65c-0.77-1.32 1.24-2.49 2.02-1.16zm-10.33 10.12l1.95 3.37c-2.31 1.33-4.24-2.05-1.95-3.37zm7.53 4.77l3.1-1.78c0.91-0.52 0.11-1.9-0.8-1.37l-3.9 2.23c-0.71 0.41-1.62 0.22-2.1-0.45l1.72-0.98c0.92-0.53 0.12-1.9-0.8-1.38l-1.72 0.99-1.33-2.28 3.59-2.06c0.92-0.52 0.12-1.9-0.8-1.37l-3.58 2.05c-0.34-0.74-0.06-1.62 0.66-2.03l5.98-3.43 4.99 8.57c0.38 0.66 0.9 1.06 1.46 1.25q-0.35 0.58-0.93 0.91l-2.51 1.44c-0.97 0.56-2.19 0.43-3.03-0.31z"/><path class="s1" d="m41.8 44.83c0-0.59 1.49-0.91 2.02-0.23 0.65 0.84 1.92-0.13 1.27-0.96v-0.01c-0.36-0.45-0.87-0.77-1.43-0.91v-0.37c0-1.05-1.6-1.05-1.6 0v0.39c-1.06 0.26-1.86 1.05-1.86 2.1 0 2.68 3.71 1.82 3.71 2.82 0 0.6-1.49 0.91-2.02 0.23-0.64-0.83-1.91 0.13-1.27 0.97 0.36 0.45 0.87 0.77 1.44 0.91v0.37c0 1.05 1.6 1.05 1.6 0v-0.39c1.06-0.27 1.85-1.06 1.85-2.09 0-2.69-3.71-1.83-3.71-2.83z"/><path class="s1" d="m51 45.6c-0.41-5.39-5.98-8.88-11.06-6.94l-1.87-0.27c-0.73-0.11-1.46 0.12-2 0.62-0.53 0.51-0.81 1.22-0.74 1.95l0.16 1.77c-1.23 2.55-1.03 5.55 0.51 7.93 1.55 2.37 4.23 3.77 7.08 3.69 4.76-0.12 8.26-4.25 7.92-8.75zm-7.96 7.17c-5.06 0.13-8.28-5.18-6.02-9.52q0.1-0.21 0.08-0.44l-0.18-1.99c-0.02-0.24 0.07-0.48 0.25-0.65q0.28-0.26 0.67-0.21l2.08 0.31q0.21 0.03 0.42-0.06c4.12-1.69 8.73 1.12 9.06 5.52 0.29 3.71-2.63 6.94-6.36 7.04z"/><path class="s1" d="m21.21 19.69l1.84 0.5c0.3 0.08 0.62-0.02 0.82-0.26 0.2-0.24 0.25-0.57 0.11-0.85l-2.75-5.76v-3.47c0-0.84-0.33-1.65-0.93-2.24-0.6-0.6-1.42-0.93-2.27-0.93h-9.54c-1.77 0-3.2 1.42-3.2 3.17v9.49c0 0.84 0.34 1.65 0.94 2.24 0.6 0.6 1.41 0.93 2.26 0.93h9.54c1.63 0 3-1.21 3.18-2.82zm-14.32-0.35v-9.49c0-0.87 0.72-1.59 1.6-1.59h9.54c0.43 0 0.84 0.17 1.14 0.47 0.3 0.3 0.46 0.7 0.46 1.12v3.65q0 0.18 0.08 0.34l2.08 4.36-1.14-0.31c-0.24-0.07-0.5-0.02-0.7 0.13-0.2 0.15-0.32 0.39-0.32 0.63v0.68c0 0.42-0.16 0.83-0.46 1.13-0.3 0.3-0.71 0.46-1.14 0.46h-9.54c-0.88 0-1.6-0.71-1.6-1.58z"/><path class="s1" d="m15.77 12.67c0.44-1.68-0.37-2.84-2.05-2.84h-0.92c-1.59 0-2.3 1.2-2.01 2.81-1.15 0.79-1.83 2.1-1.82 3.49 0 4.72 8.58 4.7 8.58 0h0.01c0-1.37-0.66-2.66-1.79-3.46zm-5.2 3.46c-0.01-1.02 0.58-1.95 1.5-2.4 0.36-0.18 0.54-0.6 0.4-0.98-0.18-0.51-0.36-1.33 0.33-1.33h0.92c0.42 0 0.91 0.06 0.36 1.27-0.18 0.39-0.01 0.85 0.38 1.04 0.92 0.45 1.5 1.38 1.5 2.4 0 2.6-5.39 2.6-5.39 0z"/><path id="Philly Data" class="s1" d="m60.6 44l5.6-28.9 4 0.3q0.8-0.2 1.8-0.3 1.1-0.1 2.4-0.1 1.9 0 3.4 0.3 1.6 0.3 2.8 1.1 1.1 0.7 1.7 1.9 0.7 1.2 0.7 3 0 2.6-1 4.7-0.9 2.1-2.6 3.6-1.6 1.5-3.9 2.2-2.3 0.8-4.8 0.8-0.6 0-1.4 0-0.7 0-1.5-0.1l-2.2 11.5zm12.5-25.6q-0.8 0-1.4 0.1-0.6 0-1.2 0.1l-2 10.2h1.1q4.1 0 6.1-1.7 1.9-1.8 1.9-4.8 0-1.7-1-2.8-1-1.1-3.5-1.1zm18.8-5.6l-1.4 7.2q-0.2 1.3-0.6 2.6-0.3 1.3-0.7 2.4-0.3 1.1-0.7 2.1-0.3 0.9-0.4 1.4 1.2-3 3.3-4.5 2.1-1.4 4.7-1.4 2.8 0 4.1 1.4 1.3 1.4 1.3 3.8 0 1.7-0.4 3.3-0.4 1.7-1 3.2-0.5 1.5-0.9 2.9-0.5 1.4-0.5 2.7 0 0.8 0.1 2 0.1 1.1 0.3 2.1h-4.8q-0.1-0.7-0.2-1.3 0-0.6 0-1.3 0-1.7 0.4-3.3 0.4-1.6 0.9-3.2 0.5-1.6 0.8-3.1 0.4-1.5 0.4-2.9 0-1-0.5-1.7-0.5-0.7-1.8-0.7-1.2 0-2.3 1-1.1 1-2.1 2.6-0.9 1.5-1.7 3.4-0.6 1.9-1 3.6l-1.3 6.9h-4.8l5.9-30.3zm19.8 0.2q1.3 0 2 0.7 0.6 0.8 0.6 2.1 0 1.2-0.8 2.2-0.9 0.9-2.3 0.9-1.4 0-2.1-0.7-0.6-0.8-0.6-2 0-1.3 0.8-2.3 0.9-0.9 2.4-0.9zm-3.2 31.2q-1.9 0-2.9-1-1.1-1-1.1-2.6 0-0.6 0.2-1.3l3.2-16.4h4.8l-3.1 16q-0.1 0.2-0.1 0.4 0 0.1 0 0.3 0 1 0.7 1 0.7 0 1.4-0.1 0.7-0.2 0.8-0.2v3.1q-0.5 0.2-1.1 0.4-0.5 0.2-1.2 0.3-0.7 0.1-1.6 0.1zm16.3-3.9v3.1q-0.5 0.2-1.2 0.4-0.6 0.2-1.5 0.3-0.8 0.1-1.8 0.1-2 0-3-1-1-1-1-2.6 0-0.6 0.1-1.2l5.1-25.8 4.8-0.8-5 26.1q0 0.2 0 0.4 0 0.1 0 0.3 0 1 1.1 1 0.9 0 1.6-0.1 0.7-0.2 0.8-0.2zm12 0v3.1q-0.5 0.2-1.2 0.4-0.6 0.2-1.5 0.3-0.8 0.1-1.8 0.1-2 0-3-1-1-1-1-2.6 0-0.6 0.1-1.2l5.1-25.8 4.8-0.8-5 26.1q0 0.2 0 0.4 0 0.1 0 0.3 0 1 1.1 1 0.9 0 1.6-0.1 0.7-0.2 0.8-0.2zm24.2-17.4q0-0.1-0.2 0.8-0.2 0.8-0.5 2.2-0.3 1.5-0.7 3.2-0.4 1.7-0.7 3.4-0.3 1.7-0.5 3.1-0.2 1.4-0.2 2.1 0 1.1 0.1 2 0.1 0.9 0.3 1.8 0.1 0.9 0.2 1.8 0.1 0.8 0.1 1.8 0 2.4-0.7 4-0.6 1.6-1.8 2.6-1.2 0.9-2.9 1.4-1.7 0.4-3.7 0.4-1.3 0-2.5-0.3-1.3-0.3-2.4-0.6-1.2-0.4-2.2-0.9-1-0.4-1.7-0.8l1.6-3.6q0.9 0.4 1.8 0.8 0.9 0.4 1.9 0.7 1 0.4 2.1 0.6 1 0.2 2 0.2 2 0 3.1-1.3 1.1-1.2 1.1-3.1 0-0.4 0-0.8 0-0.5 0-1-0.1-0.6-0.1-1.4 0-0.8 0-1.9 0-0.8 0.1-1.8 0.1-1 0.2-1.7l-0.8 1.8q-1.3 3-3.4 4.4-2 1.5-4.6 1.5-2.8 0-4.2-1.4-1.3-1.4-1.3-3.8 0-1.7 0.5-3.3 0.4-1.6 0.9-3.1 0.6-1.6 1-3.1 0.4-1.5 0.4-3 0-0.8-0.1-1.6 0-0.9-0.1-1.4l4.1-1q0.5 0.9 0.6 2.1 0.2 1.2 0.2 2.2 0 1.5-0.4 2.9-0.4 1.4-0.9 2.8-0.4 1.3-0.9 2.6-0.4 1.4-0.4 2.8 0 1 0.5 1.7 0.5 0.7 1.9 0.7 1.1 0 2.2-1 1.2-1 2.1-2.5 1-1.6 1.7-3.5 0.7-1.9 1.1-3.7l1.3-6.8zm143.7 21.1l5.5-29 3.9 0.3q1.5-0.3 3.2-0.5 1.7-0.2 3.4-0.2 4.9 0 7.2 2.5 2.2 2.5 2.2 7 0 4.4-0.8 8-0.9 3.6-3 6.3-2 2.7-5.4 4.2-3.4 1.4-8.4 1.4-1.3 0-2.5 0-1.2 0-2.1 0-0.9 0-1.5 0-0.6 0-0.6 0zm14.5-25.6q-1.4 0-2.6 0.1-1.1 0.1-2.1 0.5l-4.1 21.2h3q3.2 0 5.3-1.3 2.2-1.3 3.5-3.4 1.3-2.2 1.9-4.9 0.5-2.8 0.5-5.7 0-1.5-0.2-2.6-0.3-1.2-0.9-2.1-0.7-0.8-1.7-1.3-1-0.5-2.6-0.5zm19.8 25.9q-1.5 0-2.6-0.6-1.1-0.6-1.7-1.6-0.7-1-1.1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.4-4.7 1.5-2 3.7-3.1 2.3-1.2 5.2-1.2 0.7 0 2.1 0.2 1.3 0.1 3 0.9l2.7 0.2-1.9 10q-0.4 2.2-0.4 4 0 2.1 0.5 3.2 0.5 1.2 1 1.8l-3.9 1.6q-0.6-0.7-1-1.8-0.4-1.1-0.4-2.5 0-0.5 0.1-1.4 0.1-0.9 0.2-2l-0.7 1.7q-0.8 1.7-1.6 2.9-0.9 1.1-1.9 1.8-0.9 0.6-2 0.9-1 0.3-2.2 0.3zm1.6-3.5q1.1 0 2.2-1.2 1.1-1.2 2-3 0.9-1.7 1.5-3.7 0.7-2 1-3.6l0.6-3q-0.5-0.3-1.2-0.4-0.6 0-1.2 0-1.9 0-3.3 1.1-1.4 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.4 2-0.4 3.9 0 1.9 0.6 2.6 0.5 0.8 1.6 0.8zm15.6-14.4v-3.5h4.3l1.9-5.4 4.1-0.9-1.3 6.3h4.8l-0.6 3.5h-4.9l-2.4 12.7q0 0.2-0.1 0.3 0 0.2 0 0.3 0 0.6 0.4 0.9 0.3 0.2 1.3 0.2 0.6 0 1.2-0.1 0.6-0.1 1.2-0.3 0.6-0.1 1.2-0.4v3.3q-0.7 0.3-1.6 0.5-0.7 0.2-1.7 0.4-1 0.1-2.1 0.1-2.6 0-3.7-0.9-1.1-0.9-1.1-2.7 0-0.6 0.1-1.2l2.6-13.1zm19.9 17.9q-1.6 0-2.6-0.6-1.1-0.6-1.8-1.6-0.7-1-1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.3-4.7 1.6-2 3.8-3.1 2.2-1.2 5.2-1.2 0.7 0 2 0.2 1.4 0.1 3.1 0.9l2.7 0.1-1.9 10.1q-0.5 2.2-0.5 4 0 2.1 0.5 3.2 0.6 1.2 1.1 1.8l-3.9 1.6q-0.6-0.7-1.1-1.8-0.4-1.1-0.4-2.5 0-0.5 0.1-1.4 0.1-0.9 0.2-2l-0.7 1.7q-0.7 1.7-1.6 2.9-0.8 1.1-1.8 1.8-1 0.6-2.1 0.9-1 0.3-2.1 0.3zm1.6-3.5q1.1 0 2.1-1.2 1.1-1.2 2-3 0.9-1.7 1.6-3.7 0.7-2 1-3.6l0.6-3q-0.5-0.3-1.2-0.4-0.7 0-1.3 0-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.6 0.8 1.7 0.8z"/><path id="Budget" class="s0" d="m172.6 44l5.6-28.9 4 0.3q0.7-0.2 1.8-0.3 1.1-0.1 2.4-0.1 1.9 0 3.4 0.3 1.6 0.3 2.8 1.1 1.1 0.7 1.7 1.9 0.7 1.2 0.7 3 0 2.6-1.5 4.5-1.5 1.9-3.9 3 2 0.8 2.9 2.3 0.9 1.5 0.9 3.5 0 2.2-1 4-0.9 1.7-2.6 2.9-1.7 1.3-4 1.9-2.3 0.6-5 0.6-1.1 0-2.4 0-1.2 0-2.3 0-1 0-1.8 0-0.7 0-0.8 0zm10.6-13.1h-3.1l-1.8 9.7h2.1q3.5 0 5.6-1.5 2-1.5 2-4 0-0.9-0.2-1.7-0.2-0.8-0.7-1.3-0.6-0.6-1.6-0.9-0.9-0.3-2.3-0.3zm1.9-12.5q-0.8 0-1.4 0.1-0.6 0-1.2 0.1l-1.6 8.7h1.7q2 0 3.3-0.4 1.3-0.4 2.1-1.1 0.9-0.7 1.2-1.6 0.4-0.9 0.4-1.9 0-1.7-1-2.8-1-1.1-3.5-1.1zm15.2 8.3q0-0.9 0-1.7-0.1-0.9-0.2-1.3l4.1-1.1q0.4 1 0.6 2.2 0.2 1.1 0.2 2.2 0 1.5-0.4 2.9-0.4 1.3-0.9 2.7-0.5 1.3-0.9 2.7-0.4 1.3-0.4 2.7 0 1.1 0.5 1.8 0.5 0.7 1.8 0.7 1.2 0 2.3-1 1.1-1 2.1-2.6 1-1.6 1.7-3.5 0.7-1.9 1-3.6l1.4-6.9h4.8l-2.3 10.9q-0.3 1.2-0.4 2.2-0.1 0.9-0.1 1.8 0 2.1 0.6 3.2 0.5 1.2 1 1.9l-3.9 1.5q-0.6-0.7-1.1-1.8-0.4-1.1-0.4-2.4 0-0.6 0.1-1.5 0.1-0.8 0.2-2l-0.7 1.8q-1.3 2.9-3.4 4.4-2.1 1.4-4.6 1.4-2.9 0-4.2-1.4-1.3-1.4-1.3-3.8 0-1.7 0.4-3.3 0.5-1.6 1-3.1 0.5-1.5 1-3 0.4-1.5 0.4-3zm42-13.9l-4 21q-0.2 1.2-0.4 2.2-0.1 1-0.1 1.8 0 2.1 0.6 3.3 0.5 1.1 1 1.8l-3.9 1.5q-0.6-0.7-1.1-1.8-0.3-1.1-0.3-2.4 0-0.6 0-1.4 0.1-0.9 0.3-2.1l-0.8 1.8q-0.7 1.6-1.6 2.8-0.8 1.1-1.8 1.8-1 0.7-2 1-1.1 0.2-2.2 0.2-1.5 0-2.6-0.6-1.1-0.6-1.8-1.5-0.7-1.1-1-2.3-0.3-1.3-0.3-2.7 0-3 0.8-5.7 0.8-2.6 2.3-4.6 1.6-2 3.8-3.2 2.3-1.1 5.2-1.1 0.5 0 1.3 0.1 0.8 0 1.9 0.3l1.9-9.3zm-14.8 28q1.1 0 2.2-1.2 1.1-1.2 2-3 0.9-1.7 1.5-3.7 0.7-2 1.1-3.6l0.6-3q-0.6-0.3-1.2-0.4-0.7 0-1.3 0-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.5 0.8 1.6 0.8zm32.1-17.2l2.5 0.2q-0.2 1-0.6 2.9-0.4 1.9-0.8 4-0.4 2.1-0.7 4.1-0.3 1.8-0.3 2.9 0 1.1 0.1 2 0.1 0.9 0.3 1.8 0.1 0.9 0.2 1.8 0.1 0.8 0.1 1.8 0 2.4-0.6 4-0.7 1.6-1.9 2.6-1.1 0.9-2.9 1.4-1.6 0.4-3.7 0.4-1.2 0-2.5-0.3-1.2-0.3-2.4-0.6-1.2-0.4-2.2-0.9-1-0.4-1.7-0.8l1.7-3.6q0.8 0.4 1.7 0.8 1 0.4 2 0.7 1 0.4 2 0.6 1 0.2 2 0.2 2 0 3.1-1.3 1.2-1.2 1.2-3.1 0-0.4-0.1-0.8 0-0.5 0-1-0.1-0.6-0.1-1.4 0-0.8 0-1.9 0-0.7 0.1-1.6 0.2-0.9 0.2-1.9l-0.8 1.8q-0.7 1.7-1.6 2.9-0.8 1.1-1.8 1.8-0.9 0.6-2 0.9-1 0.3-2.1 0.3-1.6 0-2.7-0.6-1-0.6-1.7-1.6-0.7-1-1.1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.4-4.7 1.5-2 3.8-3.1 2.2-1.2 5.1-1.2 1.5 0 2.9 0.4 1.4 0.3 2.4 0.7zm-10.1 17.2q1.1 0 2.2-1.2 1.1-1.3 2.1-3.3 0.9-1.9 1.7-4.4 0.8-2.4 1.2-4.9l0.2-0.7q-0.7-0.2-1.4-0.3-0.6-0.1-1.1-0.1-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.5 0.8 1.6 0.8zm15.7-3.5q0-3.1 0.8-5.8 0.8-2.7 2.3-4.7 1.6-2.1 3.8-3.2 2.3-1.2 5.1-1.2 3.4 0 4.8 1.2 1.4 1.3 1.4 3.4 0 1.9-1 3.5-0.9 1.5-2.7 2.7-1.7 1.1-4.1 1.9-2.4 0.6-5.3 0.8 0 0.4 0 0.7 0 0.4 0 0.8 0 2 0.8 2.8 0.9 0.8 2.3 0.8 0.9 0 1.9-0.3 1.2-0.3 2.2-0.6 1.2-0.4 2.4-0.9l1 3.1q-1.3 0.6-2.7 1.1-1.2 0.4-2.7 0.7-1.5 0.3-3.1 0.3-2 0-3.4-0.6-1.4-0.6-2.2-1.6-0.8-1-1.2-2.3-0.4-1.3-0.4-2.6zm11-11.6q-0.9 0-1.8 0.6-0.9 0.5-1.6 1.5-0.6 1-1.1 2.3-0.5 1.3-0.9 2.7 2-0.1 3.4-0.6 1.4-0.5 2.4-1.3 1-0.7 1.4-1.5 0.6-0.8 0.6-1.6 0-1-0.6-1.6-0.5-0.5-1.8-0.5zm7.9 0.7v-3.5h4.3l1.9-5.4 4.1-0.9-1.3 6.3h4.8l-0.6 3.5h-4.9l-2.4 12.7q0 0.2-0.1 0.3 0 0.2 0 0.3 0 0.6 0.4 0.9 0.3 0.2 1.3 0.2 0.6 0 1.2-0.1 0.6-0.1 1.2-0.3 0.6-0.1 1.2-0.4v3.3q-0.7 0.3-1.6 0.5-0.7 0.2-1.7 0.4-1 0.1-2.1 0.1-2.6 0-3.7-0.9-1.1-0.9-1.1-2.7 0-0.6 0.1-1.2l2.6-13.1z"/></svg></a>
+    <nav aria-label="Sections">
+      <a href="#baseline">Where things stand</a>
+      <a href="#explorer">Dial the shock</a>
+      <a href="#revenue">Revenue lost</a>
+      <a href="#reserves">The cushion</a>
+      <a href="#cuts">The cuts</a>
+      <a href="#ramifications">Ramifications</a>
+      <a href="#method">Method</a>
+      <a class="cta" href="https://phillybudget.org/">PhillyBudget.org</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{padding:72px 0 56px;text-align:center}
+.hero h1{font-style:italic;font-size:clamp(2.4rem,6vw,4.4rem);max-width:20ch;margin:0 auto;letter-spacing:-.02em}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:46rem;margin:1.5rem auto 0}
+.hero .eyebrow{margin-bottom:1rem;color:var(--soft);font-size:1rem}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">A stress test of the FY2027 General Fund</div>
+    <h1>What happens to Philly's <span>budget</span> if unemployment spikes?</h1>
+    <p>Four shocks to the city's unemployment rate — up 5, 10, 20 and 30 percentage points — run through the City's own FY2027 revenue estimates and PhillyBudget.org spending data. Dial the shock yourself, then read what it would set in motion. A stylized first-full-year estimate, not a forecast.</p>
+  </div>
+</section>
+
+<!-- ============ BASELINE ============ -->
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.tile{background:var(--bg);border-radius:8px;box-shadow:0 10px 15px -3px rgba(15,23,43,.08),0 4px 6px -4px rgba(15,23,43,.08);padding:22px 24px}
+.tile .num{font-family:Amaranth,sans-serif;font-size:2.6rem;font-weight:700;line-height:1;color:var(--brand)}
+.tile .lab{font-weight:600;margin:.5rem 0 .2rem}
+.tile .note{font-size:.95rem;color:var(--muted)}
+.band{background:var(--bg2)}
+</style>
+<section id="baseline" class="band">
+  <div class="wrap">
+    <h2>Where things stand</h2>
+    <p class="lead">Philadelphia leans on the wage tax more than any other big American city. That is the whole story of what follows: when jobs disappear, nearly half the General Fund's revenue goes with them, and the property tax — the stable one — is a smaller share here than elsewhere.</p>
+    <div class="tiles">
+      <div class="tile"><div class="num">4.3%</div><div class="lab">Unemployment rate today</div><div class="note">34,200 of 800,100 Philadelphians in the labor force (BLS, October 2026, preliminary)</div></div>
+      <div class="tile"><div class="num">$6.58B</div><div class="lab">General Fund revenue, FY27</div><div class="note">45% of it ($2.98B) is the wage &amp; net profits tax, including the PICA share — the line that moves first when jobs vanish</div></div>
+      <div class="tile"><div class="num">$6.97B</div><div class="lab">General Fund spending, FY27</div><div class="note">$1.77B is locked in any single year: debt service, pensions, the School District payment, the SEPTA subsidy, legal judgments</div></div>
+      <div class="tile"><div class="num">$655M</div><div class="lab">Reserves on hand</div><div class="note">$365M projected fund balance at the end of FY27 plus the $290M Budget Stabilization (rainy-day) Reserve</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPLORER ============ -->
+<style>
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:20px 0 28px}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button{border:1px solid var(--line);background:var(--bg);color:var(--muted);font-weight:600;font-size:.95rem;padding:8px 18px;border-radius:999px;min-height:44px}
+.presets button:hover{background:var(--bg2);color:var(--ink)}
+.presets button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.slider{display:flex;align-items:center;gap:12px;flex:1 1 320px}
+.slider label{font-weight:600;color:var(--muted)}
+.slider input{flex:1;min-width:160px;accent-color:var(--brand);height:44px}
+.slider output{font-weight:700;min-width:5.5rem;font-variant-numeric:tabular-nums}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;background:var(--bg);border-radius:8px;box-shadow:0 10px 15px -3px rgba(15,23,43,.1),0 4px 6px -4px rgba(15,23,43,.1);border-top:6px solid var(--r2);padding:28px}
+.big{font-family:Amaranth,sans-serif;font-size:3.6rem;font-weight:700;line-height:1;color:var(--ink)}
+.big small{font-family:ui-sans-serif,system-ui,sans-serif;font-size:1rem;font-weight:400;color:var(--soft);margin-left:.5rem}
+.jobs{font-size:1.15rem;font-weight:600;margin:.5rem 0 .25rem}
+.cmp{color:var(--muted);font-size:1rem}
+.stat{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:1rem}
+.stat b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat.hole{background:var(--red-bg);margin:0 -10px;padding:10px 10px;border-radius:6px;border-top:none}
+.stat.hole b{color:var(--red);font-size:1.15rem}
+.eq{border-top:1px solid var(--line);padding-top:10px;font-size:1rem;margin-bottom:10px}
+</style>
+<section id="explorer">
+  <div class="wrap">
+    <h2>Dial the shock</h2>
+    <p class="lead">Each percentage point of unemployment is roughly 8,000 Philadelphians losing work. The hole is the revenue lost plus the extra demand on homeless, human-service and health programs, per year, once the shock is fully in the tax base.</p>
+    <div class="ctl">
+      <div class="presets" role="group" aria-label="Preset scenarios">
+        <button type="button" data-pts="5" aria-pressed="false">+5 points</button>
+        <button type="button" data-pts="10" aria-pressed="true">+10 points</button>
+        <button type="button" data-pts="20" aria-pressed="false">+20 points</button>
+        <button type="button" data-pts="30" aria-pressed="false">+30 points</button>
+      </div>
+      <div class="slider">
+        <label for="pts">Shock</label>
+        <input type="range" id="pts" name="pts" min="1" max="30" step="1" value="10">
+        <output for="pts" id="ptsOut">+10 points</output>
+      </div>
+    </div>
+    <div class="panel" id="panel" aria-live="polite">
+      <div>
+        <div class="eyebrow" id="pTitle">+10 points</div>
+        <div class="big"><span id="pRate">14.3%</span><small>unemployment</small></div>
+        <div class="jobs" id="pJobs">80,000 more Philadelphians out of work</div>
+        <div class="cmp" id="pCmp">Worse than the pandemic year as a whole (12.2% average in 2020).</div>
+      </div>
+      <div>
+        <div class="stat"><span>Revenue lost per year</span><b id="pRev">−$689M</b></div>
+        <div class="stat"><span>Added service demand</span><b id="pDem">+$27M</b></div>
+        <div class="stat hole"><span><b>Annual hole</b></span><b id="pGap">$716M</b></div>
+        <div class="stat"><span>Share of all revenue</span><b id="pGapPct">10.9%</b></div>
+        <div class="stat"><span>Reserves last</span><b id="pMonths">11 months</b></div>
+        <div class="stat" style="border-bottom:1px solid var(--line)"><span>Cut to unlocked spending</span><b id="pCut">14%</b></div>
+      </div>
+      <div>
+        <div class="eq"><b>The hole equals</b> <span id="pEq">about the General Fund budgets of Prisons, Human Services, Homeless Services and the Free Library ($716M).</span></div>
+        <div class="eq"><b>Biggest single loss:</b> <span id="pTop">wage &amp; net profits tax (city + PICA), −$311M</span></div>
+        <div class="eq"><b>Hardest-hit line:</b> <span id="pHard">realty transfer tax, down 31%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVENUE CHART ============ -->
+<style>
+.chart{width:100%;height:auto;display:block;font-family:inherit}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.95rem;color:var(--muted);margin:14px 0 24px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;font-size:1rem;color:var(--muted)}
+.notes b{color:var(--ink)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:.9rem;opacity:0;transition:opacity .12s;z-index:9;max-width:260px}
+.tv{margin-top:18px;font-size:.95rem}
+.tv summary{cursor:pointer;color:var(--link);font-weight:600}
+table.data{border-collapse:collapse;width:100%;margin-top:12px;font-size:.95rem}
+table.data th,table.data td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+table.data th:first-child,table.data td:first-child{text-align:left}
+table.data thead th{border-bottom:2px solid var(--ink)}
+</style>
+<section id="revenue" class="band">
+  <div class="wrap">
+    <h2>Where the revenue goes missing</h2>
+    <p class="lead">Annual revenue lost by tax, in millions, for the four scenarios. The wage tax is the biggest dollar loss; the realty transfer tax and BIRT fall hardest in percentage terms. Hover a segment for the figure.</p>
+    <svg class="chart" id="revChart" viewBox="0 0 1072 300" role="img" aria-label="Stacked bar chart of annual revenue lost by tax for each scenario"></svg>
+    <div class="legend" id="revLegend"></div>
+    <div class="notes">
+      <div><b>Wage tax</b> falls one-for-one with jobs: −5% to −31% of a $2.98B line.</div>
+      <div><b>BIRT</b> swings twice as hard as employment: −10% to −63% of $806M — and arrives a year late, since it is paid on the prior year's income.</div>
+      <div><b>Realty transfer</b> collapses with the housing market: −16% to −75% of $377M, as it did in 2008–09.</div>
+      <div><b>Real estate tax</b> barely moves in year one, because assessments lag — which is why cities that lean on property taxes weather recessions better than Philadelphia.</div>
+    </div>
+    <details class="tv"><summary>Show the numbers as a table</summary><table class="data" id="revTable"></table></details>
+  </div>
+</section>
+
+<!-- ============ RESERVES ============ -->
+<style>
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.callout{background:var(--tint);border-left:4px solid var(--brand);padding:22px 24px;border-radius:0 8px 8px 0}
+.callout .eyebrow{margin-bottom:10px}
+.callout ul{margin:0;padding-left:18px;font-size:1rem}
+.callout li{margin-bottom:8px}
+</style>
+<section id="reserves">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>How long the cushion lasts</h2>
+        <p class="lead">Months the $655M in reserves could cover the annual hole, if nothing else changed.</p>
+        <svg class="chart" id="resChart" viewBox="0 0 620 230" role="img" aria-label="Bar chart of months of reserve cover for each scenario"></svg>
+      </div>
+      <div class="callout">
+        <div class="eyebrow">Why the cushion is thinner than it looks</div>
+        <ul>
+          <li>The City's own five-year plan already spends the fund balance down from $1.18B (FY25) to $365M (FY27) and $59M by FY29. A shock lands on a cushion that is shrinking by design.</li>
+          <li>PICA, the state oversight board, must approve a balanced five-year plan every year. A hole this size forces a revised plan within months, not years.</li>
+          <li>A $91M Federal Funding Reserve exists too, but it is earmarked for cuts in federal grants — a second shock that often arrives with the first.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUTS ============ -->
+<style>
+.scroll{overflow-x:auto;background:var(--bg);border-radius:8px;box-shadow:0 10px 15px -3px rgba(15,23,43,.08),0 4px 6px -4px rgba(15,23,43,.08)}
+table.cuts{border-collapse:collapse;width:100%;min-width:720px;font-size:.98rem}
+table.cuts th,table.cuts td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+table.cuts th:first-child,table.cuts td:first-child{text-align:left}
+table.cuts thead th{background:var(--bg2);border-bottom:2px solid var(--ink);font-size:.9rem}
+table.cuts thead th.neg{color:var(--red)}
+table.cuts td.on,table.cuts th.on{background:var(--red-bg);font-weight:700}
+table.cuts tr.locked td,table.cuts tr.locked th{color:var(--soft)}
+table.cuts tbody tr:last-child td,table.cuts tbody tr:last-child th{border-bottom:none}
+.fine{font-size:.95rem;color:var(--muted);margin-top:14px}
+</style>
+<section id="cuts" class="band">
+  <div class="wrap">
+    <h2>What closing the hole would take</h2>
+    <p class="lead">Once reserves are gone, the hole has to be closed every year. $1.77B of spending cannot be cut in a single year, so the burden falls on the remaining $5.2B. Below: the cut if it were spread evenly across everything unlocked, by People's Budget category (FY27 General Fund, PhillyBudget.org). The highlighted column follows the slider's nearest preset.</p>
+    <div class="scroll">
+      <table class="cuts" id="cutTable">
+        <thead><tr><th scope="col">Category</th><th scope="col">FY27 budget</th><th scope="col" class="neg">+5 pts (−7%)</th><th scope="col" class="neg">+10 pts (−14%)</th><th scope="col" class="neg">+20 pts (−28%)</th><th scope="col" class="neg">+30 pts (−40%)</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fine">Even spreading is the gentlest case. In practice police and fire are protected first, so libraries, recreation, sanitation, health and human services absorb a larger share — exactly the pattern of the 2009 "Plan C" and the 2020 cuts.</p>
+  </div>
+</section>
+
+<!-- ============ RAMIFICATIONS ============ -->
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.col{border-top:4px solid var(--r2);padding-top:14px}
+.col .eyebrow{margin-bottom:10px;color:var(--ink)}
+.col p{font-size:1rem;color:var(--muted);margin-bottom:10px}
+.col p b{color:var(--ink)}
+.hist{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:32px}
+.hist div{background:var(--bg2);padding:22px 24px;border-radius:8px;font-size:1rem}
+.hist .eyebrow{margin-bottom:8px}
+</style>
+<section id="ramifications">
+  <div class="wrap">
+    <h2>The ramifications, year by year</h2>
+    <p class="lead">What each shock sets in motion, based on how the City handled 2009 and 2020.</p>
+    <div class="cols">
+      <div class="col" style="border-color:var(--r1)">
+        <div class="eyebrow">+5 points · a 2009-scale recession</div>
+        <p><b>Year 1:</b> hiring freeze and overtime limits; the fund balance absorbs the hit; PICA demands a revised five-year plan.</p>
+        <p><b>Year 2:</b> a $358M structural gap. The rainy-day fund is drained, and the City reaches for revenue — a 1-point sales-tax increase raises about $170M, the 2009 playbook — alongside flat budgets and attrition.</p>
+        <p><b>After:</b> a slow climb. After 2009, unemployment stayed above 10% for three straight years (2010–2012) and did not fall below 8% until 2015.</p>
+      </div>
+      <div class="col" style="border-color:var(--r2)">
+        <div class="eyebrow">+10 points · a 2020-scale shock</div>
+        <p><b>Year 1:</b> reserves run out inside the budget year; mid-year cuts; layoffs in the hundreds, as in 2020; capital projects deferred.</p>
+        <p><b>Year 2:</b> a $716M hole, the size of the 2020 shortfall: library hours cut, pools and rec programs shuttered, arts and commerce grants slashed, planned wage- and business-tax cuts halted.</p>
+        <p><b>After:</b> BIRT and property-tax losses arrive a year or two late, stretching the gap into years 2–3; credit-rating downgrades raise the cost of every future bond.</p>
+      </div>
+      <div class="col" style="border-color:var(--r3)">
+        <div class="eyebrow">+20 points · beyond anything since the 1930s</div>
+        <p><b>Year 1:</b> reserves gone in about five months; an emergency plan to PICA; thousands of layoffs across every department.</p>
+        <p><b>Year 2:</b> a $1.43B hole — Police and Fire combined. The 2009 "Plan C" (close all 53 libraries and 160 rec centers, cut 3,000 jobs, defund the courts) would cover roughly a tenth of it.</p>
+        <p><b>After:</b> only state and federal rescue closes a gap this size; a market crash of this scale also balloons the pension bill, which cannot be cut.</p>
+      </div>
+      <div class="col" style="border-color:var(--r4)">
+        <div class="eyebrow">+30 points · depression</div>
+        <p><b>Year 1:</b> reserves exhausted in under four months; short-term borrowing to make payroll; services pared to police, fire, water and sanitation.</p>
+        <p><b>Year 2:</b> a $2.08B hole, a third of all revenue — Police, Fire, Prisons, Human Services and Public Health together. No combination of cuts and local taxes closes it.</p>
+        <p><b>After:</b> insolvency without a state or federal bailout, as in 1991 when PICA was created; a recovery measured in a decade, not years.</p>
+      </div>
+    </div>
+    <div class="hist">
+      <div><div class="eyebrow">Last time: 2009, the Great Recession</div>Unemployment went from 6.4% to 10.2%. Facing a $700M multi-year hole, the City drafted "Plan C": 3,000 layoffs, every library branch and recreation center closed, two health centers shut, no City money for the courts. It was averted one day before layoff notices went out, when the state allowed a sales-tax increase (7% to 8%) and a two-year, $230M pension-payment deferral.</div>
+      <div><div class="eyebrow">Last time: 2020, the pandemic</div>Unemployment tripled from 5.9% to 18% in four months. The City projected a $749M revenue shortfall — 15% of the prior year's spending — and answered with drained reserves, a hiring freeze, hundreds of layoffs, library branches cut to five days a week, and a halt to planned tax cuts. Federal relief money then plugged the following years.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ METHOD ============ -->
+<style>
+.method{background:var(--dark);color:var(--dark-ink);padding:48px 0 56px}
+.method h2{color:#fff}
+.method .eyebrow{color:#93c5fd;margin-bottom:10px}
+.method .two{gap:48px;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.method p,.method li{font-size:.98rem}
+.method ul{padding-left:18px;margin:0 0 1rem}
+.method a{color:#fff}
+.method table{border-collapse:collapse;font-size:.95rem;margin-bottom:1rem}
+.method td,.method th{padding:4px 12px 4px 0;text-align:left;border-bottom:1px solid rgba(255,255,255,.15)}
+.credit{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.95rem;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.credit .logo{color:#fff}
+.credit .logo svg{height:32px}
+</style>
+<footer id="method" class="method">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">How the numbers were built</div>
+      <p>"Up 5%" is read as five percentage points added to the October 2026 unemployment rate (4.3%), so the four scenarios are rates of 9.3%, 14.3%, 24.3% and 34.3%. One point is about 8,000 people on an 800,100-person labor force. Jobs lost are divided by today's 765,900 employed residents to get the percentage fall in employment.</p>
+      <p>Revenue loss = FY27 adopted estimate × percentage fall in employment × an elasticity, capped at a 75% loss on any line. The elasticities are anchored on 2008–10 and 2020 collections:</p>
+      <table>
+        <tr><th>Revenue line</th><th>FY27 estimate</th><th>Elasticity</th></tr>
+        <tr><td>Wage, earnings &amp; net profits (city + PICA)</td><td>$2,976M</td><td>1.0</td></tr>
+        <tr><td>Business income &amp; receipts tax</td><td>$806M</td><td>2.0</td></tr>
+        <tr><td>Realty transfer tax</td><td>$377M</td><td>3.0</td></tr>
+        <tr><td>Sales tax</td><td>$342M</td><td>1.2</td></tr>
+        <tr><td>Real estate tax (city share)</td><td>$1,012M</td><td>0.15</td></tr>
+        <tr><td>Beverage tax; local non-tax revenue</td><td>$73M; $435M</td><td>0.5</td></tr>
+        <tr><td>Other taxes</td><td>$55M</td><td>1.0</td></tr>
+        <tr><td>State, federal and other-government revenue</td><td>$501M</td><td>0 (held flat)</td></tr>
+      </table>
+      <p>Added service demand is +0.5% cost per 1% fall in employment on $523M of General Fund homeless, human-services, public-health and behavioral-health spending. "Locked" spending is debt service ($431M), pension contributions ($857M), the School District payment ($284M), the SEPTA subsidy ($135M) and indemnities ($61M). Reserves are the projected end-of-FY27 fund balance ($365M) plus the Budget Stabilization Reserve ($290M). All figures are first-full-year, steady-state effects; in reality BIRT and property-tax losses arrive one to two years later, which spreads the pain over more years rather than shrinking it. This is a stylized stress test, not a forecast.</p>
+    </div>
+    <div>
+      <div class="eyebrow">Sources</div>
+      <ul>
+        <li>City of Philadelphia, <a href="https://www.phila.gov/media/20260710132645/fy2027-budget-in-brief-approved.pdf">FY2027 Adopted Operating Budget in Brief</a> — revenues, fund balance, reserves.</li>
+        <li><a href="https://phillybudget.org/">PhillyBudget.org</a> — FY2027 General Fund obligations by department and People's Budget category.</li>
+        <li>U.S. Bureau of Labor Statistics, <a href="https://www.bls.gov/eag/eag.pa_philadelphia_co.htm">Local Area Unemployment Statistics, Philadelphia City/County</a> — October 2026 (preliminary); annual rates 2007–2025 via FRED.</li>
+        <li>PICA monthly tax reports and City Controller economic reports, 2008–09 — realty transfer and wage-tax declines.</li>
+        <li>Pew Charitable Trusts, <a href="https://www.pew.org/en/research-and-analysis/issue-briefs/2024/03/philadelphias-post-arpa-fiscal-reality">Philadelphia's Post-ARPA Fiscal Reality</a> (2024); city budget reviews (2009, 2021).</li>
+        <li>Contemporary reporting on the 2009 "Plan C" budget and the FY2021 pandemic budget (Inquirer, WHYY, NBC10, CBS Philadelphia).</li>
+      </ul>
+      <div class="eyebrow">Historical anchors</div>
+      <ul>
+        <li>Philadelphia unemployment: 6.4% (2007) → 10.2% (2010) → 10.5% (2012); 5.1% (2019) → 12.2% average (2020), 18% peak in June 2020.</li>
+        <li>Wage tax collections bottomed at $1.11B in FY2010; BIRT at $365M. Realty transfer collections fell 24–45% year over year in late 2008.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="credit"><a class="logo" href="https://phillybudget.org/" aria-label="Philly Budget home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 302 59" role="img" aria-label="Philly Budget"><style>	.s0 { fill: var(--brand, #193cb9) } 	.s1 { fill: currentColor } </style><path class="s0" d="m29.62 42.8c-0.24-0.37-0.74-0.47-1.11-0.23-0.37 0.23-0.47 0.73-0.24 1.1v-0.01q1.13 1.74 2.45 3.33c0.16 0.2 0.16 0.48-0.01 0.66l-0.83 0.91v0.01c-0.17 0.19-0.46 0.22-0.67 0.07-2.12-1.52-3.92-3.43-5.29-5.63 0.63-0.19 0.72-0.29 3.38-1.81 0.89-0.51 1.55-1.32 1.88-2.29 1.38-0.45 2.31-1.85 1.86-3.33 2.42-0.83 4.93-1.1 7.63-0.84 1.06 0.1 1.21-1.49 0.15-1.58-3.01-0.29-5.81 0.03-8.51 0.99l-4.71-8.1c2.81-2.39 4.83-5.49 6.13-9.43l10.91 18.76c1.81 3.12 6.57 0.43 4.74-2.72l-3.1-5.33 0.73-0.77c0.96-1.02 1.14-2.55 0.43-3.76l-2.38-4.1c-0.7-1.22-2.13-1.84-3.5-1.51l-1.04 0.23-3.1-5.33c-1.8-3.09-6.47-0.47-4.79 2.63-1.17 4.31-3.07 7.51-5.9 9.98-2-2.13-5.78 0.21-4.53 3l-6 3.44c-1.27 0.73-1.88 2.22-1.48 3.62l-0.13 0.07c-4.07 2.33-0.53 8.46 3.56 6.12l0.12-0.07c0.84 0.84 2.07 1.16 3.21 0.82 0.67 0.8 1.62 1.32 2.66 1.46 1.53 2.67 3.62 4.97 6.13 6.77 0.87 0.62 2.08 0.5 2.8-0.3l0.83-0.91c0.7-0.78 0.72-1.95 0.05-2.75q-1.26-1.51-2.33-3.17zm4.42-29.91l11.96 20.57c0.75 1.3-1.2 2.45-1.98 1.13l-11.84-20.37c-0.98-1.7 1.16-2.55 1.86-1.33zm5.88 5.85c0.69-0.16 1.4 0.14 1.75 0.75l2.39 4.1c0.35 0.61 0.26 1.38-0.22 1.89l-0.39 0.41-4.09-7.02zm-16.15 7.32l5.6 9.65c0.77 1.33-1.23 2.51-2.02 1.16l-5.6-9.65c-0.77-1.32 1.24-2.49 2.02-1.16zm-10.33 10.12l1.95 3.37c-2.31 1.33-4.24-2.05-1.95-3.37zm7.53 4.77l3.1-1.78c0.91-0.52 0.11-1.9-0.8-1.37l-3.9 2.23c-0.71 0.41-1.62 0.22-2.1-0.45l1.72-0.98c0.92-0.53 0.12-1.9-0.8-1.38l-1.72 0.99-1.33-2.28 3.59-2.06c0.92-0.52 0.12-1.9-0.8-1.37l-3.58 2.05c-0.34-0.74-0.06-1.62 0.66-2.03l5.98-3.43 4.99 8.57c0.38 0.66 0.9 1.06 1.46 1.25q-0.35 0.58-0.93 0.91l-2.51 1.44c-0.97 0.56-2.19 0.43-3.03-0.31z"/><path class="s1" d="m41.8 44.83c0-0.59 1.49-0.91 2.02-0.23 0.65 0.84 1.92-0.13 1.27-0.96v-0.01c-0.36-0.45-0.87-0.77-1.43-0.91v-0.37c0-1.05-1.6-1.05-1.6 0v0.39c-1.06 0.26-1.86 1.05-1.86 2.1 0 2.68 3.71 1.82 3.71 2.82 0 0.6-1.49 0.91-2.02 0.23-0.64-0.83-1.91 0.13-1.27 0.97 0.36 0.45 0.87 0.77 1.44 0.91v0.37c0 1.05 1.6 1.05 1.6 0v-0.39c1.06-0.27 1.85-1.06 1.85-2.09 0-2.69-3.71-1.83-3.71-2.83z"/><path class="s1" d="m51 45.6c-0.41-5.39-5.98-8.88-11.06-6.94l-1.87-0.27c-0.73-0.11-1.46 0.12-2 0.62-0.53 0.51-0.81 1.22-0.74 1.95l0.16 1.77c-1.23 2.55-1.03 5.55 0.51 7.93 1.55 2.37 4.23 3.77 7.08 3.69 4.76-0.12 8.26-4.25 7.92-8.75zm-7.96 7.17c-5.06 0.13-8.28-5.18-6.02-9.52q0.1-0.21 0.08-0.44l-0.18-1.99c-0.02-0.24 0.07-0.48 0.25-0.65q0.28-0.26 0.67-0.21l2.08 0.31q0.21 0.03 0.42-0.06c4.12-1.69 8.73 1.12 9.06 5.52 0.29 3.71-2.63 6.94-6.36 7.04z"/><path class="s1" d="m21.21 19.69l1.84 0.5c0.3 0.08 0.62-0.02 0.82-0.26 0.2-0.24 0.25-0.57 0.11-0.85l-2.75-5.76v-3.47c0-0.84-0.33-1.65-0.93-2.24-0.6-0.6-1.42-0.93-2.27-0.93h-9.54c-1.77 0-3.2 1.42-3.2 3.17v9.49c0 0.84 0.34 1.65 0.94 2.24 0.6 0.6 1.41 0.93 2.26 0.93h9.54c1.63 0 3-1.21 3.18-2.82zm-14.32-0.35v-9.49c0-0.87 0.72-1.59 1.6-1.59h9.54c0.43 0 0.84 0.17 1.14 0.47 0.3 0.3 0.46 0.7 0.46 1.12v3.65q0 0.18 0.08 0.34l2.08 4.36-1.14-0.31c-0.24-0.07-0.5-0.02-0.7 0.13-0.2 0.15-0.32 0.39-0.32 0.63v0.68c0 0.42-0.16 0.83-0.46 1.13-0.3 0.3-0.71 0.46-1.14 0.46h-9.54c-0.88 0-1.6-0.71-1.6-1.58z"/><path class="s1" d="m15.77 12.67c0.44-1.68-0.37-2.84-2.05-2.84h-0.92c-1.59 0-2.3 1.2-2.01 2.81-1.15 0.79-1.83 2.1-1.82 3.49 0 4.72 8.58 4.7 8.58 0h0.01c0-1.37-0.66-2.66-1.79-3.46zm-5.2 3.46c-0.01-1.02 0.58-1.95 1.5-2.4 0.36-0.18 0.54-0.6 0.4-0.98-0.18-0.51-0.36-1.33 0.33-1.33h0.92c0.42 0 0.91 0.06 0.36 1.27-0.18 0.39-0.01 0.85 0.38 1.04 0.92 0.45 1.5 1.38 1.5 2.4 0 2.6-5.39 2.6-5.39 0z"/><path id="Philly Data" class="s1" d="m60.6 44l5.6-28.9 4 0.3q0.8-0.2 1.8-0.3 1.1-0.1 2.4-0.1 1.9 0 3.4 0.3 1.6 0.3 2.8 1.1 1.1 0.7 1.7 1.9 0.7 1.2 0.7 3 0 2.6-1 4.7-0.9 2.1-2.6 3.6-1.6 1.5-3.9 2.2-2.3 0.8-4.8 0.8-0.6 0-1.4 0-0.7 0-1.5-0.1l-2.2 11.5zm12.5-25.6q-0.8 0-1.4 0.1-0.6 0-1.2 0.1l-2 10.2h1.1q4.1 0 6.1-1.7 1.9-1.8 1.9-4.8 0-1.7-1-2.8-1-1.1-3.5-1.1zm18.8-5.6l-1.4 7.2q-0.2 1.3-0.6 2.6-0.3 1.3-0.7 2.4-0.3 1.1-0.7 2.1-0.3 0.9-0.4 1.4 1.2-3 3.3-4.5 2.1-1.4 4.7-1.4 2.8 0 4.1 1.4 1.3 1.4 1.3 3.8 0 1.7-0.4 3.3-0.4 1.7-1 3.2-0.5 1.5-0.9 2.9-0.5 1.4-0.5 2.7 0 0.8 0.1 2 0.1 1.1 0.3 2.1h-4.8q-0.1-0.7-0.2-1.3 0-0.6 0-1.3 0-1.7 0.4-3.3 0.4-1.6 0.9-3.2 0.5-1.6 0.8-3.1 0.4-1.5 0.4-2.9 0-1-0.5-1.7-0.5-0.7-1.8-0.7-1.2 0-2.3 1-1.1 1-2.1 2.6-0.9 1.5-1.7 3.4-0.6 1.9-1 3.6l-1.3 6.9h-4.8l5.9-30.3zm19.8 0.2q1.3 0 2 0.7 0.6 0.8 0.6 2.1 0 1.2-0.8 2.2-0.9 0.9-2.3 0.9-1.4 0-2.1-0.7-0.6-0.8-0.6-2 0-1.3 0.8-2.3 0.9-0.9 2.4-0.9zm-3.2 31.2q-1.9 0-2.9-1-1.1-1-1.1-2.6 0-0.6 0.2-1.3l3.2-16.4h4.8l-3.1 16q-0.1 0.2-0.1 0.4 0 0.1 0 0.3 0 1 0.7 1 0.7 0 1.4-0.1 0.7-0.2 0.8-0.2v3.1q-0.5 0.2-1.1 0.4-0.5 0.2-1.2 0.3-0.7 0.1-1.6 0.1zm16.3-3.9v3.1q-0.5 0.2-1.2 0.4-0.6 0.2-1.5 0.3-0.8 0.1-1.8 0.1-2 0-3-1-1-1-1-2.6 0-0.6 0.1-1.2l5.1-25.8 4.8-0.8-5 26.1q0 0.2 0 0.4 0 0.1 0 0.3 0 1 1.1 1 0.9 0 1.6-0.1 0.7-0.2 0.8-0.2zm12 0v3.1q-0.5 0.2-1.2 0.4-0.6 0.2-1.5 0.3-0.8 0.1-1.8 0.1-2 0-3-1-1-1-1-2.6 0-0.6 0.1-1.2l5.1-25.8 4.8-0.8-5 26.1q0 0.2 0 0.4 0 0.1 0 0.3 0 1 1.1 1 0.9 0 1.6-0.1 0.7-0.2 0.8-0.2zm24.2-17.4q0-0.1-0.2 0.8-0.2 0.8-0.5 2.2-0.3 1.5-0.7 3.2-0.4 1.7-0.7 3.4-0.3 1.7-0.5 3.1-0.2 1.4-0.2 2.1 0 1.1 0.1 2 0.1 0.9 0.3 1.8 0.1 0.9 0.2 1.8 0.1 0.8 0.1 1.8 0 2.4-0.7 4-0.6 1.6-1.8 2.6-1.2 0.9-2.9 1.4-1.7 0.4-3.7 0.4-1.3 0-2.5-0.3-1.3-0.3-2.4-0.6-1.2-0.4-2.2-0.9-1-0.4-1.7-0.8l1.6-3.6q0.9 0.4 1.8 0.8 0.9 0.4 1.9 0.7 1 0.4 2.1 0.6 1 0.2 2 0.2 2 0 3.1-1.3 1.1-1.2 1.1-3.1 0-0.4 0-0.8 0-0.5 0-1-0.1-0.6-0.1-1.4 0-0.8 0-1.9 0-0.8 0.1-1.8 0.1-1 0.2-1.7l-0.8 1.8q-1.3 3-3.4 4.4-2 1.5-4.6 1.5-2.8 0-4.2-1.4-1.3-1.4-1.3-3.8 0-1.7 0.5-3.3 0.4-1.6 0.9-3.1 0.6-1.6 1-3.1 0.4-1.5 0.4-3 0-0.8-0.1-1.6 0-0.9-0.1-1.4l4.1-1q0.5 0.9 0.6 2.1 0.2 1.2 0.2 2.2 0 1.5-0.4 2.9-0.4 1.4-0.9 2.8-0.4 1.3-0.9 2.6-0.4 1.4-0.4 2.8 0 1 0.5 1.7 0.5 0.7 1.9 0.7 1.1 0 2.2-1 1.2-1 2.1-2.5 1-1.6 1.7-3.5 0.7-1.9 1.1-3.7l1.3-6.8zm143.7 21.1l5.5-29 3.9 0.3q1.5-0.3 3.2-0.5 1.7-0.2 3.4-0.2 4.9 0 7.2 2.5 2.2 2.5 2.2 7 0 4.4-0.8 8-0.9 3.6-3 6.3-2 2.7-5.4 4.2-3.4 1.4-8.4 1.4-1.3 0-2.5 0-1.2 0-2.1 0-0.9 0-1.5 0-0.6 0-0.6 0zm14.5-25.6q-1.4 0-2.6 0.1-1.1 0.1-2.1 0.5l-4.1 21.2h3q3.2 0 5.3-1.3 2.2-1.3 3.5-3.4 1.3-2.2 1.9-4.9 0.5-2.8 0.5-5.7 0-1.5-0.2-2.6-0.3-1.2-0.9-2.1-0.7-0.8-1.7-1.3-1-0.5-2.6-0.5zm19.8 25.9q-1.5 0-2.6-0.6-1.1-0.6-1.7-1.6-0.7-1-1.1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.4-4.7 1.5-2 3.7-3.1 2.3-1.2 5.2-1.2 0.7 0 2.1 0.2 1.3 0.1 3 0.9l2.7 0.2-1.9 10q-0.4 2.2-0.4 4 0 2.1 0.5 3.2 0.5 1.2 1 1.8l-3.9 1.6q-0.6-0.7-1-1.8-0.4-1.1-0.4-2.5 0-0.5 0.1-1.4 0.1-0.9 0.2-2l-0.7 1.7q-0.8 1.7-1.6 2.9-0.9 1.1-1.9 1.8-0.9 0.6-2 0.9-1 0.3-2.2 0.3zm1.6-3.5q1.1 0 2.2-1.2 1.1-1.2 2-3 0.9-1.7 1.5-3.7 0.7-2 1-3.6l0.6-3q-0.5-0.3-1.2-0.4-0.6 0-1.2 0-1.9 0-3.3 1.1-1.4 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.4 2-0.4 3.9 0 1.9 0.6 2.6 0.5 0.8 1.6 0.8zm15.6-14.4v-3.5h4.3l1.9-5.4 4.1-0.9-1.3 6.3h4.8l-0.6 3.5h-4.9l-2.4 12.7q0 0.2-0.1 0.3 0 0.2 0 0.3 0 0.6 0.4 0.9 0.3 0.2 1.3 0.2 0.6 0 1.2-0.1 0.6-0.1 1.2-0.3 0.6-0.1 1.2-0.4v3.3q-0.7 0.3-1.6 0.5-0.7 0.2-1.7 0.4-1 0.1-2.1 0.1-2.6 0-3.7-0.9-1.1-0.9-1.1-2.7 0-0.6 0.1-1.2l2.6-13.1zm19.9 17.9q-1.6 0-2.6-0.6-1.1-0.6-1.8-1.6-0.7-1-1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.3-4.7 1.6-2 3.8-3.1 2.2-1.2 5.2-1.2 0.7 0 2 0.2 1.4 0.1 3.1 0.9l2.7 0.1-1.9 10.1q-0.5 2.2-0.5 4 0 2.1 0.5 3.2 0.6 1.2 1.1 1.8l-3.9 1.6q-0.6-0.7-1.1-1.8-0.4-1.1-0.4-2.5 0-0.5 0.1-1.4 0.1-0.9 0.2-2l-0.7 1.7q-0.7 1.7-1.6 2.9-0.8 1.1-1.8 1.8-1 0.6-2.1 0.9-1 0.3-2.1 0.3zm1.6-3.5q1.1 0 2.1-1.2 1.1-1.2 2-3 0.9-1.7 1.6-3.7 0.7-2 1-3.6l0.6-3q-0.5-0.3-1.2-0.4-0.7 0-1.3 0-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.6 0.8 1.7 0.8z"/><path id="Budget" class="s0" d="m172.6 44l5.6-28.9 4 0.3q0.7-0.2 1.8-0.3 1.1-0.1 2.4-0.1 1.9 0 3.4 0.3 1.6 0.3 2.8 1.1 1.1 0.7 1.7 1.9 0.7 1.2 0.7 3 0 2.6-1.5 4.5-1.5 1.9-3.9 3 2 0.8 2.9 2.3 0.9 1.5 0.9 3.5 0 2.2-1 4-0.9 1.7-2.6 2.9-1.7 1.3-4 1.9-2.3 0.6-5 0.6-1.1 0-2.4 0-1.2 0-2.3 0-1 0-1.8 0-0.7 0-0.8 0zm10.6-13.1h-3.1l-1.8 9.7h2.1q3.5 0 5.6-1.5 2-1.5 2-4 0-0.9-0.2-1.7-0.2-0.8-0.7-1.3-0.6-0.6-1.6-0.9-0.9-0.3-2.3-0.3zm1.9-12.5q-0.8 0-1.4 0.1-0.6 0-1.2 0.1l-1.6 8.7h1.7q2 0 3.3-0.4 1.3-0.4 2.1-1.1 0.9-0.7 1.2-1.6 0.4-0.9 0.4-1.9 0-1.7-1-2.8-1-1.1-3.5-1.1zm15.2 8.3q0-0.9 0-1.7-0.1-0.9-0.2-1.3l4.1-1.1q0.4 1 0.6 2.2 0.2 1.1 0.2 2.2 0 1.5-0.4 2.9-0.4 1.3-0.9 2.7-0.5 1.3-0.9 2.7-0.4 1.3-0.4 2.7 0 1.1 0.5 1.8 0.5 0.7 1.8 0.7 1.2 0 2.3-1 1.1-1 2.1-2.6 1-1.6 1.7-3.5 0.7-1.9 1-3.6l1.4-6.9h4.8l-2.3 10.9q-0.3 1.2-0.4 2.2-0.1 0.9-0.1 1.8 0 2.1 0.6 3.2 0.5 1.2 1 1.9l-3.9 1.5q-0.6-0.7-1.1-1.8-0.4-1.1-0.4-2.4 0-0.6 0.1-1.5 0.1-0.8 0.2-2l-0.7 1.8q-1.3 2.9-3.4 4.4-2.1 1.4-4.6 1.4-2.9 0-4.2-1.4-1.3-1.4-1.3-3.8 0-1.7 0.4-3.3 0.5-1.6 1-3.1 0.5-1.5 1-3 0.4-1.5 0.4-3zm42-13.9l-4 21q-0.2 1.2-0.4 2.2-0.1 1-0.1 1.8 0 2.1 0.6 3.3 0.5 1.1 1 1.8l-3.9 1.5q-0.6-0.7-1.1-1.8-0.3-1.1-0.3-2.4 0-0.6 0-1.4 0.1-0.9 0.3-2.1l-0.8 1.8q-0.7 1.6-1.6 2.8-0.8 1.1-1.8 1.8-1 0.7-2 1-1.1 0.2-2.2 0.2-1.5 0-2.6-0.6-1.1-0.6-1.8-1.5-0.7-1.1-1-2.3-0.3-1.3-0.3-2.7 0-3 0.8-5.7 0.8-2.6 2.3-4.6 1.6-2 3.8-3.2 2.3-1.1 5.2-1.1 0.5 0 1.3 0.1 0.8 0 1.9 0.3l1.9-9.3zm-14.8 28q1.1 0 2.2-1.2 1.1-1.2 2-3 0.9-1.7 1.5-3.7 0.7-2 1.1-3.6l0.6-3q-0.6-0.3-1.2-0.4-0.7 0-1.3 0-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.5 0.8 1.6 0.8zm32.1-17.2l2.5 0.2q-0.2 1-0.6 2.9-0.4 1.9-0.8 4-0.4 2.1-0.7 4.1-0.3 1.8-0.3 2.9 0 1.1 0.1 2 0.1 0.9 0.3 1.8 0.1 0.9 0.2 1.8 0.1 0.8 0.1 1.8 0 2.4-0.6 4-0.7 1.6-1.9 2.6-1.1 0.9-2.9 1.4-1.6 0.4-3.7 0.4-1.2 0-2.5-0.3-1.2-0.3-2.4-0.6-1.2-0.4-2.2-0.9-1-0.4-1.7-0.8l1.7-3.6q0.8 0.4 1.7 0.8 1 0.4 2 0.7 1 0.4 2 0.6 1 0.2 2 0.2 2 0 3.1-1.3 1.2-1.2 1.2-3.1 0-0.4-0.1-0.8 0-0.5 0-1-0.1-0.6-0.1-1.4 0-0.8 0-1.9 0-0.7 0.1-1.6 0.2-0.9 0.2-1.9l-0.8 1.8q-0.7 1.7-1.6 2.9-0.8 1.1-1.8 1.8-0.9 0.6-2 0.9-1 0.3-2.1 0.3-1.6 0-2.7-0.6-1-0.6-1.7-1.6-0.7-1-1.1-2.3-0.3-1.3-0.3-2.6 0-3 0.8-5.7 0.8-2.7 2.4-4.7 1.5-2 3.8-3.1 2.2-1.2 5.1-1.2 1.5 0 2.9 0.4 1.4 0.3 2.4 0.7zm-10.1 17.2q1.1 0 2.2-1.2 1.1-1.3 2.1-3.3 0.9-1.9 1.7-4.4 0.8-2.4 1.2-4.9l0.2-0.7q-0.7-0.2-1.4-0.3-0.6-0.1-1.1-0.1-1.9 0-3.3 1.1-1.3 1.1-2.2 2.8-0.8 1.6-1.2 3.7-0.3 2-0.3 3.9 0 1.9 0.5 2.6 0.5 0.8 1.6 0.8zm15.7-3.5q0-3.1 0.8-5.8 0.8-2.7 2.3-4.7 1.6-2.1 3.8-3.2 2.3-1.2 5.1-1.2 3.4 0 4.8 1.2 1.4 1.3 1.4 3.4 0 1.9-1 3.5-0.9 1.5-2.7 2.7-1.7 1.1-4.1 1.9-2.4 0.6-5.3 0.8 0 0.4 0 0.7 0 0.4 0 0.8 0 2 0.8 2.8 0.9 0.8 2.3 0.8 0.9 0 1.9-0.3 1.2-0.3 2.2-0.6 1.2-0.4 2.4-0.9l1 3.1q-1.3 0.6-2.7 1.1-1.2 0.4-2.7 0.7-1.5 0.3-3.1 0.3-2 0-3.4-0.6-1.4-0.6-2.2-1.6-0.8-1-1.2-2.3-0.4-1.3-0.4-2.6zm11-11.6q-0.9 0-1.8 0.6-0.9 0.5-1.6 1.5-0.6 1-1.1 2.3-0.5 1.3-0.9 2.7 2-0.1 3.4-0.6 1.4-0.5 2.4-1.3 1-0.7 1.4-1.5 0.6-0.8 0.6-1.6 0-1-0.6-1.6-0.5-0.5-1.8-0.5zm7.9 0.7v-3.5h4.3l1.9-5.4 4.1-0.9-1.3 6.3h4.8l-0.6 3.5h-4.9l-2.4 12.7q0 0.2-0.1 0.3 0 0.2 0 0.3 0 0.6 0.4 0.9 0.3 0.2 1.3 0.2 0.6 0 1.2-0.1 0.6-0.1 1.2-0.3 0.6-0.1 1.2-0.4v3.3q-0.7 0.3-1.6 0.5-0.7 0.2-1.7 0.4-1 0.1-2.1 0.1-2.6 0-3.7-0.9-1.1-0.9-1.1-2.7 0-0.6 0.1-1.2l2.6-13.1z"/></svg></a><span>A PhillyBudget.org explainer · open budget data for Philadelphia</span></div>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="status" aria-hidden="true"></div>
+
+<script>
+// ---------- Model ----------
+const LF = 800.1, EMP = 765.9, RATE = 4.3;           // thousands; BLS LAUS Oct 2026 (p)
+const REV = [                                          // FY27 adopted General Fund, $M
+  { k:'wage', name:'Wage & net profits tax (city + PICA)', amt:2975.791, el:1.0, color:'var(--s1)' },
+  { k:'birt', name:'Business income & receipts tax (BIRT)', amt:806.429, el:2.0, color:'var(--s2)' },
+  { k:'rtt',  name:'Realty transfer tax', amt:377.260, el:3.0, color:'var(--s3)' },
+  { k:'sales',name:'Sales tax', amt:342.044, el:1.2, color:'var(--s4)' },
+  { k:'re',   name:'Real estate tax (city share)', amt:1011.858, el:0.15, color:'var(--s5)' },
+  { k:'bev',  name:'Beverage tax', amt:72.516, el:0.5, color:'var(--s5)' },
+  { k:'oth',  name:'Other taxes', amt:55.324, el:1.0, color:'var(--s5)' },
+  { k:'non',  name:'Local non-tax revenue (fees, fines, permits)', amt:434.983, el:0.5, color:'var(--s5)' },
+  { k:'gov',  name:'State, federal & other-government revenue', amt:501.427, el:0, color:'var(--s5)' },
+];
+const TOTAL_REV = 6577.632, MAX_LOSS = 0.75;
+const DEMAND_BASE = 522.74, DEMAND_EL = 0.5;         // $M of GF homeless, DHS, health, behavioral health, CEO, NCAC
+const RESERVES = 364.582 + 290;                        // fund balance + Budget Stabilization Reserve
+const FIXED = 430.864 + 857 + 284.053 + 134.989 + 61.278;
+const TOTAL_OBL = 6967.811, FLEX = TOTAL_OBL - FIXED;
+const DEPTS = [                                        // FY27 General Fund, $M (PhillyBudget.org)
+  ['Police',934.4],['Fire',460.9],['Prisons',317.7],['Human Services',234.5],['Public Health',158.5],['the First Judicial District (courts)',138.4],['trash collection (Sanitation)',124.8],['Parks & Recreation',89.3],['Homeless Services',85.3],['the Free Library',78.3],['the District Attorney',60.1]
+];
+const CATS = [
+  ['Police',937.5],['Courts & the justice system',616.5],['Emergency services (Fire, 911)',460.9],['Youth services (Human Services)',234.5],['Public health centers',158.5],['Trash & sanitation',124.8],['Housing & homeless services',120.3],['Parks & recreation',89.3],['Libraries',78.3],['Mental health & substance use',32.5],['Government operations (unlocked part)',4068.9-FIXED]
+];
+const PRESETS = [5,10,20,30];
+const SHORT = { wage:'wage & net profits tax (city + PICA)', birt:'business income & receipts tax (BIRT)', rtt:'realty transfer tax', sales:'sales tax', re:'real estate tax', bev:'beverage tax', oth:'other taxes', non:'local non-tax revenue', gov:'state & federal revenue' };
+const COMPARE = p => p<=4 ? 'A moderate recession — about the 2001 or 2008 experience.' :
+  p<=7 ? 'About where the city bottomed out after the Great Recession (10.2% in 2010).' :
+  p<=12 ? 'Worse than the pandemic year as a whole (12.2% average in 2020).' :
+  p<=15 ? 'Around the COVID lockdown peak (18% in June 2020) — but lasting, not a spike.' :
+  p<=24 ? 'Past the COVID lockdown peak (18% in June 2020) — and staying there.' :
+  'Beyond the Great Depression (U.S. unemployment peaked near 25% in 1933).';
+
+function model(pts){
+  const jobs = pts/100*LF, e = jobs/EMP;
+  const loss = REV.map(r => ({...r, loss: r.amt*Math.min(r.el*e, MAX_LOSS), pct: Math.min(r.el*e, MAX_LOSS)}));
+  const revLoss = loss.reduce((s,r)=>s+r.loss,0);
+  const demand = DEMAND_BASE*DEMAND_EL*e, gap = revLoss+demand;
+  return { pts, rate: RATE+pts, jobs, e, loss, revLoss, demand, gap, gapPct: gap/TOTAL_REV*100, months: RESERVES/(gap/12), cut: gap/FLEX*100 };
+}
+const fmtM = v => v>=1000 ? '$'+(v/1000).toFixed(2)+'B' : '$'+Math.round(v)+'M';
+const fmtK = v => (Math.round(v)*1000).toLocaleString('en-US');
+function equiv(gap){
+  // best subset of up to 5 departments whose budgets come closest to the hole
+  let best=null;
+  const n=DEPTS.length;
+  for(let mask=1; mask<(1<<n); mask++){
+    const pick=[]; let tot=0;
+    for(let i=0;i<n;i++) if(mask&(1<<i)){ pick.push(DEPTS[i]); tot+=DEPTS[i][1]; }
+    if(pick.length>5) continue;
+    const score=Math.abs(tot-gap)+pick.length*4;
+    if(!best||score<best.score) best={pick,tot,score};
+  }
+  const names=best.pick.map(p=>p[0]); const list = names.length>1 ? names.slice(0,-1).join(', ')+' and '+names[names.length-1] : names[0];
+  const rel = best.tot>gap*1.03?'a little more than':best.tot<gap*0.97?'a little less than':'about';
+  return `${rel} the General Fund budgets of ${list} (${fmtM(best.tot)}).`;
+}
+
+// ---------- Explorer ----------
+const $ = id => document.getElementById(id);
+function renderPanel(pts){
+  const m = model(pts);
+  $('ptsOut').value = `+${pts} points`;
+  $('pTitle').textContent = `+${pts} points`;
+  $('pRate').textContent = m.rate.toFixed(1)+'%';
+  $('pJobs').textContent = `${fmtK(m.jobs)} more Philadelphians out of work`;
+  $('pCmp').textContent = COMPARE(pts);
+  $('pRev').textContent = '−'+fmtM(m.revLoss);
+  $('pDem').textContent = '+'+fmtM(m.demand);
+  $('pGap').textContent = fmtM(m.gap);
+  $('pGapPct').textContent = m.gapPct.toFixed(1)+'%';
+  $('pMonths').textContent = m.months>=24 ? Math.round(m.months/12*10)/10+' years' : (Math.round(m.months*10)/10)+' months';
+  $('pCut').textContent = Math.round(m.cut)+'%';
+  $('pEq').textContent = equiv(m.gap);
+  const top = [...m.loss].sort((a,b)=>b.loss-a.loss)[0];
+  $('pTop').textContent = `${SHORT[top.k]}, −${fmtM(top.loss)}`;
+  const hard = [...m.loss].filter(r=>r.loss>0).sort((a,b)=>b.pct-a.pct)[0];
+  $('pHard').textContent = `${SHORT[hard.k]}, down ${Math.round(hard.pct*100)}%`;
+  const ramp = pts<=7?'var(--r1)':pts<=14?'var(--r2)':pts<=24?'var(--r3)':'var(--r4)';
+  $('panel').style.borderTopColor = ramp;
+  document.querySelectorAll('.presets button').forEach(b=>b.setAttribute('aria-pressed', String(+b.dataset.pts===pts)));
+  const nearest = PRESETS.reduce((a,b)=>Math.abs(b-pts)<Math.abs(a-pts)?b:a);
+  document.querySelectorAll('#cutTable .on').forEach(el=>el.classList.remove('on'));
+  const col = 2+PRESETS.indexOf(nearest);
+  document.querySelectorAll(`#cutTable tr`).forEach(tr=>{ const c=tr.children[col]; if(c) c.classList.add('on'); });
+}
+$('pts').addEventListener('input', e => renderPanel(+e.target.value));
+document.querySelectorAll('.presets button').forEach(b => b.addEventListener('click', () => { $('pts').value = b.dataset.pts; renderPanel(+b.dataset.pts); }));
+
+// ---------- Revenue chart (SVG) ----------
+const ns='http://www.w3.org/2000/svg';
+const el=(t,a={},txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!=null)n.textContent=txt;return n;};
+const tip=$('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;tip.setAttribute('aria-hidden','false');moveTip(e);}
+function moveTip(e){tip.style.left=Math.min(e.clientX+14,innerWidth-270)+'px';tip.style.top=(e.clientY+14)+'px';}
+function hideTip(){tip.style.opacity=0;tip.setAttribute('aria-hidden','true');}
+(function drawRev(){
+  const svg=$('revChart'), L=90, scale=0.42, rowH=62, top=14;
+  const groups=[['wage','birt','rtt','sales'],['re','bev','oth','non','gov']];
+  const legend=$('revLegend'); const tbl=$('revTable');
+  const head=document.createElement('thead'); head.innerHTML='<tr><th>Scenario</th><th>Wage &amp; net profits</th><th>BIRT</th><th>Realty transfer</th><th>Sales</th><th>Other</th><th>Total lost</th></tr>'; tbl.appendChild(head);
+  const body=document.createElement('tbody');
+  PRESETS.forEach((p,i)=>{
+    const m=model(p), y=top+i*rowH;
+    svg.appendChild(el('text',{x:L-12,y:y+19,'text-anchor':'end','font-size':14,'font-weight':700,fill:'var(--ink)'},`+${p} pts`));
+    let x=L; const segs=[...groups[0].map(k=>m.loss.find(r=>r.k===k)), {name:'Real estate, beverage, other taxes, fees & fines', loss:groups[1].reduce((s,k)=>s+m.loss.find(r=>r.k===k).loss,0), color:'var(--s5)', other:true}];
+    segs.forEach(s=>{ const w=s.loss*scale; if(w<0.5) return;
+      const r=el('rect',{x,y,width:Math.max(w-2,1),height:28,rx:2,fill:s.color});
+      const label=`${s.name}: −${fmtM(s.loss)}${s.other?'':' ('+Math.round(s.pct*100)+'% of the line)'}`;
+      r.addEventListener('mousemove',e=>{showTip(e,label);}); r.addEventListener('mouseleave',hideTip);
+      r.appendChild(el('title',{},label)); svg.appendChild(r); x+=w; });
+    svg.appendChild(el('text',{x:x+10,y:y+19,'font-size':15,'font-weight':700,fill:'var(--ink)'},fmtM(m.revLoss)));
+    const br=groups[0].map(k=>{const r=m.loss.find(q=>q.k===k);return `${k==='wage'?'wage':k==='birt'?'BIRT':k==='rtt'?'realty transfer':'sales'} −${fmtM(r.loss)}`;}).join(' · ')+` · other −${fmtM(segs[4].loss)}`;
+    svg.appendChild(el('text',{x:L,y:y+46,'font-size':12,fill:'var(--muted)'},br));
+    const tr=document.createElement('tr'); tr.innerHTML=`<td>+${p} pts</td>`+segs.map(s=>`<td>−${fmtM(s.loss)}</td>`).join('')+`<td><b>−${fmtM(m.revLoss)}</b></td>`; body.appendChild(tr);
+  });
+  tbl.appendChild(body);
+  [['var(--s1)','Wage & net profits tax (city + PICA share)'],['var(--s2)','Business income & receipts tax (BIRT)'],['var(--s3)','Realty transfer tax'],['var(--s4)','Sales tax'],['var(--s5)','Real estate, beverage, other taxes, fees & fines']].forEach(([c,n])=>{const s=document.createElement('span');s.innerHTML=`<i style="background:${c}"></i>${n}`;legend.appendChild(s);});
+})();
+
+// ---------- Reserves chart (SVG) ----------
+(function drawRes(){
+  const svg=$('resChart'), L=80, pxm=18, rowH=46, top=30, colors=['var(--r1)','var(--r2)','var(--r3)','var(--r4)'];
+  const lx=L+12*pxm;
+  svg.appendChild(el('line',{x1:lx,x2:lx,y1:8,y2:top+4*rowH-6,stroke:'var(--soft)','stroke-width':2,'stroke-dasharray':'5 4'}));
+  svg.appendChild(el('text',{x:lx+8,y:16,'font-size':11,'font-weight':700,fill:'var(--soft)','letter-spacing':'.06em'},'12 MONTHS = ONE BUDGET YEAR'));
+  PRESETS.forEach((p,i)=>{
+    const m=model(p), y=top+i*rowH, w=m.months*pxm;
+    svg.appendChild(el('text',{x:L-12,y:y+19,'text-anchor':'end','font-size':14,'font-weight':700,fill:'var(--ink)'},`+${p} pts`));
+    const r=el('rect',{x:L,y,width:w,height:28,rx:2,fill:colors[i]}); const label=`+${p} points: reserves cover the ${fmtM(m.gap)} annual hole for ${m.months.toFixed(1)} months`;
+    r.addEventListener('mousemove',e=>showTip(e,label)); r.addEventListener('mouseleave',hideTip); r.appendChild(el('title',{},label)); svg.appendChild(r);
+    const txt = m.months>=10 ? Math.round(m.months)+' months' : m.months.toFixed(1)+' mo.';
+    svg.appendChild(el('text',{x:L+w-8,y:y+19,'text-anchor':'end','font-size':14,'font-weight':700,fill:i===0?'#1b1b1b':'#ffffff'},txt));
+  });
+})();
+
+// ---------- Cuts table ----------
+(function drawCuts(){
+  const tb=document.querySelector('#cutTable tbody');
+  const cuts=PRESETS.map(p=>model(p).cut/100);
+  CATS.forEach(([n,a])=>{const tr=document.createElement('tr'); tr.innerHTML=`<th scope="row" style="font-weight:600">${n}</th><td>${fmtM(a)}</td>`+cuts.map(c=>`<td>−${fmtM(a*c)}</td>`).join(''); tb.appendChild(tr);});
+  const tr=document.createElement('tr'); tr.className='locked'; tr.innerHTML=`<th scope="row" style="font-weight:600">Locked: debt, pensions, School District, SEPTA, judgments</th><td>${fmtM(FIXED)}</td><td>$0</td><td>$0</td><td>$0</td><td>$0</td>`; tb.appendChild(tr);
+})();
+
+renderPanel(+$('pts').value);
+</script>
+</body>
+</html>
