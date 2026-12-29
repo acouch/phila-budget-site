@@ -15,7 +15,7 @@ INPUT_FILES = [
   },
   {
     'fiscal_year': '2027',
-    'path': '../data/output/FY2027-proposed.csv',
+    'path': '../data/output/FY2027-adopted.csv',
   },
 ]
 
