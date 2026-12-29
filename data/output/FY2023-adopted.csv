@@ -30,8 +30,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,9560549
 2023,General Fund,Commerce,Commercial Corridors & Small Businesses,"Materials, Supplies & Equip.",62654
 2023,General Fund,Commerce,Commercial Corridors & Small Businesses,"Contrib., Indemnities & Taxes",505000
-2023,General Fund,Commerce - Convention Center Subsidy,Government Operations,Purchase of Services,15000000
-2023,General Fund,Commerce - Economic Stimulus,Government Operations,Purchase of Services,13334550
+2023,General Fund,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,Purchase of Services,15000000
+2023,General Fund,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,Purchase of Services,13334550
 2023,General Fund,District Attorney,Courts & the Justice System,Personal Services,40467055
 2023,General Fund,District Attorney,Courts & the Justice System,Purchase of Services,3343738
 2023,General Fund,District Attorney,Courts & the Justice System,"Materials, Supplies & Equip.",533417
@@ -43,13 +43,13 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Finance,Government Operations,Payments to Other Funds,34066068
 2023,General Fund,Finance,Government Operations,Advances and Other Misc. Payments,32000000
 2023,General Fund,Finance - Budget Stabilization,Government Operations,Payments to Other Funds,40128000
-2023,General Fund,Finance - Community College Subsidy,Government Operations,"Contrib., Indemnities & Taxes",50106653
+2023,General Fund,Finance - Community College Subsidy,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",50106653
 2023,General Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1603509081
-2023,General Fund,Finance - Hero Scholarship Awards,Government Operations,"Contrib., Indemnities & Taxes",50000
+2023,General Fund,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",50000
 2023,General Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",67246000
 2023,General Fund,Finance - Reg #32,Government Operations,Personal Services,2800000
 2023,General Fund,Finance - Refunds,Government Operations,"Contrib., Indemnities & Taxes",250000
-2023,General Fund,Finance - School District Contribution,Government Operations,"Contrib., Indemnities & Taxes",269953201
+2023,General Fund,Finance - School District Contribution,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",269953201
 2023,General Fund,Finance - Witness Fees,Government Operations,Purchase of Services,171518
 2023,General Fund,Fire,Emergency Services,Personal Services,354321176
 2023,General Fund,Fire,Emergency Services,Purchase of Services,7068282
@@ -96,9 +96,9 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Managing Director,Government Operations,"Contrib., Indemnities & Taxes",4300000
 2023,General Fund,Managing Director,Government Operations,Payments to Other Funds,0
 2023,General Fund,Managing Director - Legal Services,Government Operations,Purchase of Services,59844449
-2023,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,Personal Services,1085500
-2023,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,Purchase of Services,1315070
-2023,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,"Materials, Supplies & Equip.",2000
+2023,General Fund,Managing Director - Citizens Police Oversight Commission,Police,Personal Services,1085500
+2023,General Fund,Managing Director - Citizens Police Oversight Commission,Police,Purchase of Services,1315070
+2023,General Fund,Managing Director - Citizens Police Oversight Commission,Police,"Materials, Supplies & Equip.",2000
 2023,General Fund,Mayor's Office,Government Operations,Personal Services,6301957
 2023,General Fund,Mayor's Office,Government Operations,Purchase of Services,815680
 2023,General Fund,Mayor's Office,Government Operations,"Materials, Supplies & Equip.",31341
@@ -131,9 +131,9 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Office of Innovation and Technology,Government Operations,Purchase of Services,57268720
 2023,General Fund,Office of Innovation and Technology,Government Operations,"Materials, Supplies & Equip.",2986610
 2023,General Fund,Office of Innovation and Technology,Government Operations,"Contrib., Indemnities & Taxes",0
-2023,General Fund,Office of Innovation and Technology - 911,Government Operations,Personal Services,1416547
-2023,General Fund,Office of Innovation and Technology - 911,Government Operations,Purchase of Services,20150466
-2023,General Fund,Office of Innovation and Technology - 911,Government Operations,"Materials, Supplies & Equip.",8064399
+2023,General Fund,Office of Innovation and Technology - 911,Emergency Services,Personal Services,1416547
+2023,General Fund,Office of Innovation and Technology - 911,Emergency Services,Purchase of Services,20150466
+2023,General Fund,Office of Innovation and Technology - 911,Emergency Services,"Materials, Supplies & Equip.",8064399
 2023,General Fund,Office of the Inspector General,Government Operations,Personal Services,2192863
 2023,General Fund,Office of the Inspector General,Government Operations,Purchase of Services,97975
 2023,General Fund,Office of the Inspector General,Government Operations,"Materials, Supplies & Equip.",5225
@@ -175,7 +175,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Public Property,Government Operations,"Materials, Supplies & Equip.",1338535
 2023,General Fund,Public Property,Government Operations,"Contrib., Indemnities & Taxes",0
 2023,General Fund,Public Property,Government Operations,Payments to Other Funds,27184004
-2023,General Fund,Public Property - SEPTA Subsidy,Government Operations,Purchase of Services,100699000
+2023,General Fund,Public Property - SEPTA Subsidy,Public Transit,Purchase of Services,100699000
 2023,General Fund,Public Property - Space Rentals,Government Operations,Purchase of Services,33293144
 2023,General Fund,Public Property - Utilities,Government Operations,Purchase of Services,32986853
 2023,General Fund,Records,Government Operations,Personal Services,3374335
@@ -195,7 +195,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,General Fund,Sheriff,Courts & the Justice System,"Contrib., Indemnities & Taxes",0
 2023,General Fund,Sinking Fund Commission (Debt Service),Government Operations,Purchase of Services,115087498
 2023,General Fund,Sinking Fund Commission (Debt Service),Government Operations,Debt Service,193710223
-2023,General Fund,Sanitation - Disposal,Government Operations,Purchase of Services,55389886
+2023,General Fund,Sanitation - Disposal,Trash & Sanitation,Purchase of Services,55389886
 2023,General Fund,Sanitation,Trash & Sanitation,Personal Services,122676329
 2023,General Fund,Sanitation,Trash & Sanitation,Purchase of Services,17725345
 2023,General Fund,Sanitation,Trash & Sanitation,"Materials, Supplies & Equip.",21994981
@@ -213,8 +213,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,Water Fund,Water,Government Operations,"Materials, Supplies & Equip.",63974830
 2023,Water Fund,Water,Government Operations,"Contrib., Indemnities & Taxes",510000
 2023,Water Fund,Water Department City of Philadelphia - 13 - City of Philadelphia,Government Operations,Payments to Other Funds,51071000
-2023,Water Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,138762106
-2023,Water Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",6000000
+2023,Water Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,138762106
+2023,Water Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",6000000
 2023,Water Fund,Revenue,Government Operations,Personal Services,10637180
 2023,Water Fund,Revenue,Government Operations,Purchase of Services,5165000
 2023,Water Fund,Revenue,Government Operations,"Materials, Supplies & Equip.",1434500
@@ -238,7 +238,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,Special Gasoline Tax Fund,Department of Streets City of Philadelphia - 15 - City of Philadelphia,Government Operations,Purchase of Services,16689495
 2023,Special Gasoline Tax Fund,Department of Streets City of Philadelphia - 15 - City of Philadelphia,Government Operations,"Materials, Supplies & Equip.",11886222
 2023,Special Gasoline Tax Fund,Department of Streets City of Philadelphia - 15 - City of Philadelphia,Government Operations,Payments to Other Funds,30000
-2023,Special Gasoline Tax Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
+2023,Special Gasoline Tax Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
 2023,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Personal Services,933892
 2023,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Pers. Svcs.-Emp.Benefits,326862
 2023,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Purchase of Services,1337817246
@@ -335,10 +335,10 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,Aviation Fund,Fire,Emergency Services,Purchase of Services,15000
 2023,Aviation Fund,Fire,Emergency Services,"Materials, Supplies & Equip.",124720
 2023,Aviation Fund,Fire,Emergency Services,Payments to Other Funds,19000
-2023,Aviation Fund,Public Property-Utilities,Government Operations,Purchase of Services,14000000
+2023,Aviation Fund,Public Property - Utilities,Government Operations,Purchase of Services,14000000
 2023,Aviation Fund,Finance,Government Operations,Purchase of Services,4800000
-2023,Aviation Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,57068882
-2023,Aviation Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",2512000
+2023,Aviation Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,57068882
+2023,Aviation Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",2512000
 2023,Aviation Fund,Sinking Fund Commission (Debt Service),Government Operations,Debt Service,119361583
 2023,Aviation Fund,Commerce,Commercial Corridors & Small Businesses,Personal Services,51601366
 2023,Aviation Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,100000000
@@ -353,7 +353,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,Community Development Fund,Planning and Development,Housing & Homeless Services,"Materials, Supplies & Equip.",252500
 2023,Community Development Fund,Planning and Development,Housing & Homeless Services,Payments to Other Funds,25000
 2023,Community Development Fund,Licenses & Inspection,Government Operations,Personal Services,490303
-2023,Community Development Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,5553245
+2023,Community Development Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,5553245
 2023,Community Development Fund,Finance,Government Operations,Advances and Other Misc. Payments,20000000
 2023,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Personal Services,2151287
 2023,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,15396570
@@ -376,8 +376,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2023,Acute Care Hospital Fund,Public Health,Public Health Centers,Payments to Other Funds,4500000
 2023,Acute Care Hospital Fund,Public Health,Public Health Centers,Purchase of Services,235000000
 2023,Acute Care Hospital Fund,Finance,Government Operations,Personal Services,75000
-2023,Acute Care Hospital Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,268882
+2023,Acute Care Hospital Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,268882
 2023,Acute Care Hospital Fund,Revenue,Government Operations,Personal Services,30000
 2023,Acute Care Hospital Fund,Revenue,Government Operations,"Materials, Supplies & Equip.",15000
-2023,Budget Stabilization Fund,Finance-Budget Stabilization,Government Operations,Payments to Other Funds,100
+2023,Budget Stabilization Fund,Finance - Budget Stabilization,Government Operations,Payments to Other Funds,100
 2023,Philadelphia County Demolition Fund,Licenses & Inspection,Government Operations,Purchase of Services,2250000

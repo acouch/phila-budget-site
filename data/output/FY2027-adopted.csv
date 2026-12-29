@@ -36,8 +36,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,8424913
 2027,General Fund,Commerce,Commercial Corridors & Small Businesses,"Materials, Supplies & Equip.",181654
 2027,General Fund,Commerce,Commercial Corridors & Small Businesses,"Contrib., Indemnities & Taxes",505000
-2027,General Fund,Commerce - Convention Center Subsidy,Government Operations,Purchase of Services,15000000
-2027,General Fund,Commerce - Economic Stimulus,Government Operations,Purchase of Services,79972309
+2027,General Fund,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,Purchase of Services,15000000
+2027,General Fund,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,Purchase of Services,79972309
 2027,General Fund,District Attorney,Courts & the Justice System,Personal Services,56816929
 2027,General Fund,District Attorney,Courts & the Justice System,Purchase of Services,4776341
 2027,General Fund,District Attorney,Courts & the Justice System,"Materials, Supplies & Equip.",832275
@@ -49,14 +49,14 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Finance,Government Operations,Payments to Other Funds,4000000
 2027,General Fund,Finance,Government Operations,Advances and Other Misc. Payments,91000100
 2027,General Fund,Finance - Budget Stabilization,Government Operations,Payments to Other Funds,52484000
-2027,General Fund,Finance - Community College Subsidy,Government Operations,"Contrib., Indemnities & Taxes",55853181
+2027,General Fund,Finance - Community College Subsidy,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",55853181
 2027,General Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1839212927
-2027,General Fund,Finance - Hero Scholarship Awards,Government Operations,"Contrib., Indemnities & Taxes",150000
-2027,General Fund,Finance - Payment to Housing Trust Fund,Government Operations,Payments to Other Funds,34668215
+2027,General Fund,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",150000
+2027,General Fund,Finance - Payment to Housing Trust Fund,Housing & Homeless Services,Payments to Other Funds,34668215
 2027,General Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",61278421
 2027,General Fund,Finance - Reg #32,Government Operations,Personal Services,8000000
 2027,General Fund,Finance - Refunds,Government Operations,"Contrib., Indemnities & Taxes",250000
-2027,General Fund,Finance - School District Contribution,Government Operations,"Contrib., Indemnities & Taxes",332052590
+2027,General Fund,Finance - School District Contribution,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",332052590
 2027,General Fund,Finance - Witness Fees,Government Operations,Purchase of Services,260094
 2027,General Fund,Fire,Emergency Services,Personal Services,398858623
 2027,General Fund,Fire,Emergency Services,Purchase of Services,20360034
@@ -101,15 +101,15 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Managing Director,Government Operations,"Materials, Supplies & Equip.",4530754
 2027,General Fund,Managing Director,Government Operations,"Contrib., Indemnities & Taxes",0
 2027,General Fund,Managing Director,Government Operations,Payments to Other Funds,350000
-2027,General Fund,Managing Director - Defenders Association,Government Operations,Purchase of Services,69047780
-2027,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,Personal Services,0
-2027,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,Purchase of Services,0
-2027,General Fund,Managing Director - Citizens Police Oversight Commission,Government Operations,"Materials, Supplies & Equip.",0
-2027,General Fund,Managing Director - Clean & Green,Government Operations,Personal Services,0
-2027,General Fund,Managing Director - Clean & Green,Government Operations,Purchase of Services,0
-2027,General Fund,Managing Director - Public Safety,Government Operations,Personal Services,0
-2027,General Fund,Managing Director - Public Safety,Government Operations,Purchase of Services,0
-2027,General Fund,Managing Director - Public Safety,Government Operations,"Materials, Supplies & Equip.",0
+2027,General Fund,Managing Director - Defenders Association,Courts & the Justice System,Purchase of Services,69047780
+2027,General Fund,Managing Director - Citizens Police Oversight Commission,Police,Personal Services,0
+2027,General Fund,Managing Director - Citizens Police Oversight Commission,Police,Purchase of Services,0
+2027,General Fund,Managing Director - Citizens Police Oversight Commission,Police,"Materials, Supplies & Equip.",0
+2027,General Fund,Managing Director - Clean & Green,Parks & Recreation,Personal Services,0
+2027,General Fund,Managing Director - Clean & Green,Parks & Recreation,Purchase of Services,0
+2027,General Fund,Managing Director - Public Safety,Courts & the Justice System,Personal Services,0
+2027,General Fund,Managing Director - Public Safety,Courts & the Justice System,Purchase of Services,0
+2027,General Fund,Managing Director - Public Safety,Courts & the Justice System,"Materials, Supplies & Equip.",0
 2027,General Fund,Mayor's Office,Government Operations,Personal Services,11462696
 2027,General Fund,Mayor's Office,Government Operations,Purchase of Services,2343826
 2027,General Fund,Mayor's Office,Government Operations,"Materials, Supplies & Equip.",158911
@@ -147,9 +147,9 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Office of Innovation and Technology,Government Operations,Purchase of Services,83413846
 2027,General Fund,Office of Innovation and Technology,Government Operations,"Materials, Supplies & Equip.",12355834
 2027,General Fund,Office of Innovation and Technology,Government Operations,Payments to Other Funds,0
-2027,General Fund,Office of Innovation and Technology - 911,Government Operations,Personal Services,1908732
-2027,General Fund,Office of Innovation and Technology - 911,Government Operations,Purchase of Services,16637321
-2027,General Fund,Office of Innovation and Technology - 911,Government Operations,"Materials, Supplies & Equip.",8868174
+2027,General Fund,Office of Innovation and Technology - 911,Emergency Services,Personal Services,1908732
+2027,General Fund,Office of Innovation and Technology - 911,Emergency Services,Purchase of Services,16637321
+2027,General Fund,Office of Innovation and Technology - 911,Emergency Services,"Materials, Supplies & Equip.",8868174
 2027,General Fund,Office of the Inspector General,Government Operations,Personal Services,2645027
 2027,General Fund,Office of the Inspector General,Government Operations,Purchase of Services,374695
 2027,General Fund,Office of the Inspector General,Government Operations,"Materials, Supplies & Equip.",8665
@@ -159,9 +159,9 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Office of Public Safety,Courts & the Justice System,Personal Services,11947725
 2027,General Fund,Office of Public Safety,Courts & the Justice System,Purchase of Services,52714064
 2027,General Fund,Office of Public Safety,Courts & the Justice System,"Materials, Supplies & Equip.",281380
-2027,General Fund,Office of Public Safety - Office of Prison Oversight,Government Operations,Personal Services,1082648
-2027,General Fund,Office of Public Safety - Office of Prison Oversight,Government Operations,Purchase of Services,349027
-2027,General Fund,Office of Public Safety - Office of Prison Oversight,Government Operations,"Materials, Supplies & Equip.",27922
+2027,General Fund,Office of Public Safety - Office of Prison Oversight,Courts & the Justice System,Personal Services,1082648
+2027,General Fund,Office of Public Safety - Office of Prison Oversight,Courts & the Justice System,Purchase of Services,349027
+2027,General Fund,Office of Public Safety - Office of Prison Oversight,Courts & the Justice System,"Materials, Supplies & Equip.",27922
 2027,General Fund,Office of Sustainability,Government Operations,Personal Services,2233034
 2027,General Fund,Office of Sustainability,Government Operations,Purchase of Services,927984
 2027,General Fund,Office of Sustainability,Government Operations,"Materials, Supplies & Equip.",2500
@@ -196,7 +196,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Public Property,Government Operations,"Materials, Supplies & Equip.",1604966
 2027,General Fund,Public Property,Government Operations,"Contrib., Indemnities & Taxes",0
 2027,General Fund,Public Property,Government Operations,Payments to Other Funds,44085905
-2027,General Fund,Public Property - SEPTA Subsidy,Government Operations,Purchase of Services,134989000
+2027,General Fund,Public Property - SEPTA Subsidy,Public Transit,Purchase of Services,134989000
 2027,General Fund,Public Property - Space Rentals,Government Operations,Purchase of Services,62130838
 2027,General Fund,Public Property - Utilities,Government Operations,Purchase of Services,37251085
 2027,General Fund,Records,Government Operations,Personal Services,4046754
@@ -209,7 +209,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,General Fund,Revenue,Government Operations,Personal Services,25206046
 2027,General Fund,Revenue,Government Operations,Purchase of Services,6627649
 2027,General Fund,Revenue,Government Operations,"Materials, Supplies & Equip.",1290545
-2027,General Fund,Sanitation - Disposal,Government Operations,Purchase of Services,65275823
+2027,General Fund,Sanitation - Disposal,Trash & Sanitation,Purchase of Services,65275823
 2027,General Fund,Sanitation,Trash & Sanitation,Personal Services,115918803
 2027,General Fund,Sanitation,Trash & Sanitation,Purchase of Services,3834816
 2027,General Fund,Sanitation,Trash & Sanitation,"Materials, Supplies & Equip.",5039632
@@ -233,8 +233,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,Water Fund,Water,Government Operations,"Materials, Supplies & Equip.",105417606
 2027,Water Fund,Water,Government Operations,"Contrib., Indemnities & Taxes",510000
 2027,Water Fund,Water,Government Operations,Payments to Other Funds,71500000
-2027,Water Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,161516062
-2027,Water Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",7000000
+2027,Water Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,161516062
+2027,Water Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",7000000
 2027,Water Fund,Revenue,Government Operations,Personal Services,14946515
 2027,Water Fund,Revenue,Government Operations,Purchase of Services,4847000
 2027,Water Fund,Revenue,Government Operations,"Materials, Supplies & Equip.",1609000
@@ -261,7 +261,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,Special Gasoline Tax Fund,Streets,Streets,Payments to Other Funds,20000
 2027,Special Gasoline Tax Fund,Sanitation,Trash & Sanitation,Personal Services,2962488
 2027,Special Gasoline Tax Fund,Sanitation,Trash & Sanitation,Payments to Other Funds,10000
-2027,Special Gasoline Tax Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
+2027,Special Gasoline Tax Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
 2027,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Personal Services,533122
 2027,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Pers. Svcs.-Emp.Benefits,177171
 2027,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Purchase of Services,1523516707
@@ -361,7 +361,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,Aviation Fund,Fleet Services,Government Operations,Personal Services,1955517
 2027,Aviation Fund,Fleet Services,Government Operations,Purchase of Services,592400
 2027,Aviation Fund,Fleet Services,Government Operations,"Materials, Supplies & Equip.",1660380
-2027,Aviation Fund,Fleet Services -Vehicle Lease/Purch.,Government Operations,"Materials, Supplies & Equip.",3000000
+2027,Aviation Fund,Fleet Services - Vehicle Lease/Purch.,Government Operations,"Materials, Supplies & Equip.",3000000
 2027,Aviation Fund,Police,Police,Personal Services,22023255
 2027,Aviation Fund,Police,Police,Purchase of Services,115200
 2027,Aviation Fund,Police,Police,"Materials, Supplies & Equip.",99200
@@ -369,10 +369,10 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,Aviation Fund,Fire,Emergency Services,Purchase of Services,20000
 2027,Aviation Fund,Fire,Emergency Services,"Materials, Supplies & Equip.",132500
 2027,Aviation Fund,Fire,Emergency Services,Payments to Other Funds,19000
-2027,Aviation Fund,Public Property-Utilities,Government Operations,Purchase of Services,20000000
+2027,Aviation Fund,Public Property - Utilities,Government Operations,Purchase of Services,20000000
 2027,Aviation Fund,Finance,Government Operations,Purchase of Services,5000000
-2027,Aviation Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,66037191
-2027,Aviation Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",3512000
+2027,Aviation Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,66037191
+2027,Aviation Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",3512000
 2027,Aviation Fund,Sinking Fund Commission (Debt Service),Government Operations,Debt Service,161255892
 2027,Aviation Fund,Aviation,Government Operations,Personal Services,77750037
 2027,Aviation Fund,Aviation,Government Operations,Purchase of Services,156229000
@@ -387,7 +387,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2027,Community Development Fund,Planning and Development,Housing & Homeless Services,"Materials, Supplies & Equip.",214000
 2027,Community Development Fund,Planning and Development,Housing & Homeless Services,Payments to Other Funds,25000
 2027,Community Development Fund,Licenses & Inspection,Government Operations,Personal Services,503500
-2027,Community Development Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,7553891
+2027,Community Development Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,7553891
 2027,Community Development Fund,Finance,Government Operations,Advances and Other Misc. Payments,20000000
 2027,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Personal Services,2021729
 2027,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,17329250

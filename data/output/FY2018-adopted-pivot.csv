@@ -13,8 +13,8 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2018,City Treasurer,Government Operations,0,0,0,0,0,1203537,0,0,0,0,0,0,0,0,1203537
 2018,Civil Service Commission,Government Operations,0,0,0,0,0,20196970,0,0,0,0,0,0,0,0,20196970
 2018,Commerce,Commercial Corridors & Small Businesses,0,177383836,0,9088312,0,5667596,10150000,0,70350000,0,0,0,0,0,272639744
-2018,Commerce - Convention Center Subsidy,Government Operations,0,0,0,0,0,15000000,0,0,0,0,0,0,0,0,15000000
-2018,Commerce - Economic Stimulus,Government Operations,0,0,0,0,0,2794448,0,0,0,0,0,0,0,0,2794448
+2018,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,0,0,0,0,0,15000000,0,0,0,0,0,0,0,0,15000000
+2018,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,0,0,0,0,0,2794448,0,0,0,0,0,0,0,0,2794448
 2018,Department of Human Services - Office of Homeless Services City of Philadelphia - 19 - City of Philadelphia,Government Operations,0,0,0,0,0,0,46880308,0,0,0,0,0,0,0,46880308
 2018,Department of Prisons,Government Operations,0,0,0,0,0,0,250000,0,0,0,0,0,0,0,250000
 2018,Department of Public Health - Office of Behavioral Health and Intellectual Disability City of Philadelphia - 16 - City of Philadelphia,Government Operations,0,0,0,0,0,0,0,1600000,0,0,0,0,0,0,1600000
@@ -22,15 +22,13 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2018,Director of Finance - Fringe Benefits City of Philadelphia - 26 - City of Philadelphia,Government Operations,268236,0,0,0,0,0,0,0,0,0,0,0,0,0,268236
 2018,District Attorney,Courts & the Justice System,0,0,0,0,0,37810487,16243469,0,0,0,0,0,0,0,54053956
 2018,Finance,Government Operations,75000,4146000,0,20000000,0,65754198,200001455,0,0,0,0,0,0,0,289976653
-2018,Finance - Community College Subsidy,Government Operations,0,0,0,0,0,30409207,0,0,0,0,0,0,0,0,30409207
-2018,Finance - Employee Benefits,Government Operations,0,0,0,0,0,1307799345,0,0,0,0,0,0,0,0,1307799345
-2018,Finance - Hero Scholarship Awards,Government Operations,0,0,0,0,0,25000,0,0,0,0,0,0,0,0,25000
-2018,Finance - Indemnities,Government Operations,0,0,0,0,0,44920000,0,0,0,0,0,0,0,0,44920000
+2018,Finance - Community College Subsidy,Schools & Early Childhood Education,0,0,0,0,0,30409207,0,0,0,0,0,0,0,0,30409207
+2018,Finance - Employee Benefits,Government Operations,0,62129873,0,4275040,0,1307799345,0,0,0,0,0,1000000,122132283,0,1497336541
+2018,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,0,0,0,0,0,25000,0,0,0,0,0,0,0,0,25000
+2018,Finance - Indemnities,Government Operations,0,2512000,0,0,0,44920000,0,0,0,0,0,0,6500000,0,53932000
 2018,Finance - Refunds,Government Operations,0,0,0,0,0,250000,0,0,0,0,0,0,0,0,250000
-2018,Finance - School District Contribution,Government Operations,0,0,0,0,0,104348281,0,0,0,0,0,0,0,0,104348281
+2018,Finance - School District Contribution,Schools & Early Childhood Education,0,0,0,0,0,104348281,0,0,0,0,0,0,0,0,104348281
 2018,Finance - Witness Fees,Government Operations,0,0,0,0,0,171518,0,0,0,0,0,0,0,0,171518
-2018,Finance-Employee Benefits,Government Operations,0,62129873,0,4275040,0,0,0,0,0,0,0,1000000,122132283,0,189537196
-2018,Finance-Indemnities,Government Operations,0,2512000,0,0,0,0,0,0,0,0,0,0,6500000,0,9012000
 2018,Fire,Emergency Services,0,0,0,0,0,247546034,20024062,0,0,0,0,0,0,0,267570096
 2018,Fire Department City of Philadelphia - 22 - City of Philadelphia,Government Operations,0,7802474,0,0,0,0,0,0,0,0,0,0,0,0,7802474
 2018,First Judicial District,Courts & the Justice System,0,0,0,0,0,111442508,26220190,0,0,0,0,0,0,0,137662698
@@ -76,10 +74,9 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2018,Procurement,Government Operations,0,0,0,0,0,4932053,0,0,0,0,0,0,89261,0,5021314
 2018,Public Health,Public Health Centers,161138764,0,0,0,0,136362067,114458760,0,0,0,0,0,0,0,411959591
 2018,Public Property,Government Operations,0,0,0,0,0,65448723,0,0,0,0,0,0,4256817,0,69705540
-2018,Public Property - SEPTA Subsidy,Government Operations,0,0,0,0,0,82749000,0,0,0,0,0,0,0,0,82749000
+2018,Public Property - SEPTA Subsidy,Public Transit,0,0,0,0,0,82749000,0,0,0,0,0,0,0,0,82749000
 2018,Public Property - Space Rentals,Government Operations,0,0,0,0,0,20950268,0,0,0,0,0,0,0,0,20950268
-2018,Public Property - Utilities,Government Operations,0,0,0,0,0,24655024,0,0,0,0,0,0,0,0,24655024
-2018,Public Property-Utilities,Government Operations,0,26900000,0,0,0,0,0,0,0,0,0,0,0,0,26900000
+2018,Public Property - Utilities,Government Operations,0,26900000,0,0,0,24655024,0,0,0,0,0,0,0,0,51555024
 2018,Records,Government Operations,0,0,0,0,0,4878928,0,0,0,0,0,0,0,0,4878928
 2018,Register of Wills,Government Operations,0,0,0,0,0,4244282,200000,0,0,0,0,0,0,0,4444282
 2018,Revenue,Government Operations,45000,0,0,0,0,30492518,26425000,0,0,0,0,0,16240700,0,73203218

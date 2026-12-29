@@ -25,6 +25,17 @@ CSV_FIELDNAMES = [
 # People's Budget tagging
 # ---------------------------------------------------------------------------
 
+def canon_hyphens(name):
+    """Collapse dashes to "-" and pad every hyphen with single spaces.
+
+    The PDFs are inconsistent ("Finance - Employee Benefits" vs
+    "Finance - Employee Benefits"), so all names go through this.
+    """
+    name = name.replace("\u2013", "-").replace("\u2014", "-")
+    name = re.sub(r"\s*-\s*", " - ", name)
+    return " ".join(name.split())
+
+
 def load_peoples_budget_tags(path=TAGGING_YML):
     """Parse the `peoples_budget:` section of tagging.yml into a dept->tag dict."""
     dept_to_tag = {}
@@ -44,7 +55,7 @@ def load_peoples_budget_tags(path=TAGGING_YML):
         if line.startswith("    -"):
             dept = stripped[1:].strip()
             if dept and current_tag:
-                dept_to_tag[dept] = current_tag
+                dept_to_tag[canon_hyphens(dept)] = current_tag
         elif line.startswith("  ") and stripped.endswith(":"):
             current_tag = stripped[:-1].strip()
         elif line.startswith("  ") and stripped.endswith("[]"):
@@ -56,7 +67,7 @@ _DEPT_TAGS = load_peoples_budget_tags()
 
 
 def tag_for(dept):
-    return _DEPT_TAGS.get(dept, DEFAULT_TAG)
+    return _DEPT_TAGS.get(canon_hyphens(dept), DEFAULT_TAG)
 
 
 # ---------------------------------------------------------------------------
@@ -75,7 +86,7 @@ DEPT_ALIASES = {
     "Board of Trustees of the Free Library of Philadelphia": "Free Library",
     "Department of Aviation": "Aviation",
     "Department of Fleet Services": "Fleet Services",
-    "Department of Fleet Services - Vehicle Purchase": "Fleet Services -Vehicle Lease/Purch.",
+    "Department of Fleet Services - Vehicle Purchase": "Fleet Services - Vehicle Lease/Purch.",
     "Department of Human Services": "Human Services",
     "Department of Human Services - Office of Homeless Services": "Office of Homeless Services",
     "Department of Licenses and Inspections": "Licenses & Inspection",
@@ -85,7 +96,7 @@ DEPT_ALIASES = {
     "Department of Public Health - Office of Behavioral Health and Intellectual Disability": "Office of Behavioral Health and Intellectual disAbility",
     "Department of Public Health - State Payment": "Public Health",
     "Department of Public Property": "Public Property",
-    "Department of Public Property - Utilities": "Public Property-Utilities",
+    "Department of Public Property - Utilities": "Public Property - Utilities",
     "Department of Revenue": "Revenue",
     "Department of Revenue - Sinking Fund Commission": "Sinking Fund Commission (Debt Service)",
     "Department of Sanitation": "Sanitation",
@@ -93,10 +104,10 @@ DEPT_ALIASES = {
     "Department of Streets - Sanitation": "Sanitation",
     "Director of Commerce": "Commerce",
     "Director of Finance": "Finance",
-    "Director of Finance - Budget Stabilization": "Finance-Budget Stabilization",
+    "Director of Finance - Budget Stabilization": "Finance - Budget Stabilization",
     "Director of Finance - Community Development Block Grant - to Be Allocated": "Finance",
-    "Director of Finance - Fringe Benefits": "Finance-Employee Benefits",
-    "Director of Finance - Indemnities": "Finance-Indemnities",
+    "Director of Finance - Fringe Benefits": "Finance - Employee Benefits",
+    "Director of Finance - Indemnities": "Finance - Indemnities",
     "Director of Finance - Provision for Other Grants": "Finance",
     "Fire Department": "Fire",
     "First Judicial District of Pennsylvania": "First Judicial District",
@@ -120,10 +131,8 @@ _JOINER_WORDS = {"of", "and", "the", "to", "for"}
 
 
 def normalize_dept(name):
-    name = name.replace("–", "-").replace("—", "-")
     # Canonicalize hyphen spacing so "X-Y", "X -Y", "X- Y", "X - Y" all match.
-    name = re.sub(r"\s*-\s*", " - ", name)
-    name = " ".join(name.split())
+    name = canon_hyphens(name)
     # Lowercase common joining words so .title()'d names match the
     # general-fund parser's "Office of Public Safety" style.
     parts = name.split(" ")
@@ -132,7 +141,8 @@ def normalize_dept(name):
         for i, w in enumerate(parts)
     ]
     name = " ".join(parts)
-    return DEPT_ALIASES.get(name, name)
+    # Alias targets are canonicalized too, so output is always "X - Y".
+    return canon_hyphens(DEPT_ALIASES.get(name, name))
 
 
 # ---------------------------------------------------------------------------

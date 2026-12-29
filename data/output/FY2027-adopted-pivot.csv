@@ -12,28 +12,25 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2027,City Treasurer,Government Operations,0,0,0,0,0,5413005,0,0,0,0,0,0,2650000,0,8063005
 2027,Civil Service Commission,Government Operations,0,0,0,0,0,45688749,0,0,0,0,0,0,0,0,45688749
 2027,Commerce,Commercial Corridors & Small Businesses,0,0,0,19350979,0,16799609,8022000,0,97200000,0,0,0,0,0,141372588
-2027,Commerce - Convention Center Subsidy,Government Operations,0,0,0,0,0,15000000,0,0,0,0,0,0,0,0,15000000
-2027,Commerce - Economic Stimulus,Government Operations,0,0,0,0,0,79972309,0,0,0,0,0,0,0,0,79972309
+2027,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,0,0,0,0,0,15000000,0,0,0,0,0,0,0,0,15000000
+2027,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,0,0,0,0,0,79972309,0,0,0,0,0,0,0,0,79972309
 2027,Department of Prisons,Government Operations,0,0,0,0,0,0,136000,0,0,0,0,0,0,0,136000
 2027,District Attorney,Courts & the Justice System,0,0,0,0,0,62425545,15484900,0,0,0,0,0,0,0,77910445
 2027,Finance,Government Operations,0,5000000,0,20000000,0,133834270,1019782740,0,0,0,0,0,0,0,1178617010
 2027,Finance - Budget Stabilization,Government Operations,0,0,0,0,0,52484000,0,0,0,0,0,0,0,0,52484000
-2027,Finance - Community College Subsidy,Government Operations,0,0,0,0,0,55853181,0,0,0,0,0,0,0,0,55853181
-2027,Finance - Employee Benefits,Government Operations,0,0,0,0,0,1839212927,0,0,0,0,0,0,0,0,1839212927
-2027,Finance - Hero Scholarship Awards,Government Operations,0,0,0,0,0,150000,0,0,0,0,0,0,0,0,150000
-2027,Finance - Indemnities,Government Operations,0,0,0,0,0,61278421,0,0,0,0,0,0,0,0,61278421
-2027,Finance - Payment to Housing Trust Fund,Government Operations,0,0,0,0,0,34668215,0,0,0,0,0,0,0,0,34668215
+2027,Finance - Community College Subsidy,Schools & Early Childhood Education,0,0,0,0,0,55853181,0,0,0,0,0,0,0,0,55853181
+2027,Finance - Employee Benefits,Government Operations,0,66037191,0,7553891,0,1839212927,0,0,0,0,0,1000000,161516062,0,2075320071
+2027,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,0,0,0,0,0,150000,0,0,0,0,0,0,0,0,150000
+2027,Finance - Indemnities,Government Operations,0,3512000,0,0,0,61278421,0,0,0,0,0,0,7000000,0,71790421
+2027,Finance - Payment to Housing Trust Fund,Housing & Homeless Services,0,0,0,0,0,34668215,0,0,0,0,0,0,0,0,34668215
 2027,Finance - Refunds,Government Operations,0,0,0,0,0,250000,0,0,0,0,0,0,0,0,250000
 2027,Finance - Reg #32,Government Operations,0,0,0,0,0,8000000,0,0,0,0,0,0,0,0,8000000
-2027,Finance - School District Contribution,Government Operations,0,0,0,0,0,332052590,0,0,0,0,0,0,0,0,332052590
+2027,Finance - School District Contribution,Schools & Early Childhood Education,0,0,0,0,0,332052590,0,0,0,0,0,0,0,0,332052590
 2027,Finance - Witness Fees,Government Operations,0,0,0,0,0,260094,0,0,0,0,0,0,0,0,260094
-2027,Finance-Employee Benefits,Government Operations,0,66037191,0,7553891,0,0,0,0,0,0,0,1000000,161516062,0,236107144
-2027,Finance-Indemnities,Government Operations,0,3512000,0,0,0,0,0,0,0,0,0,0,7000000,0,10512000
 2027,Fire,Emergency Services,0,12102111,0,0,0,463800371,30951179,0,0,0,0,0,0,0,506853661
 2027,First Judicial District,Courts & the Justice System,0,0,0,0,0,140127472,56585083,0,0,0,0,0,0,0,196712555
 2027,Fleet Services,Government Operations,0,4208297,0,0,0,60829184,0,0,0,0,0,0,10494236,0,75531717
-2027,Fleet Services - Vehicle Lease/Purch.,Government Operations,0,0,0,0,0,15359245,0,0,0,0,0,0,0,0,15359245
-2027,Fleet Services -Vehicle Lease/Purch.,Government Operations,0,3000000,0,0,0,0,0,0,0,0,0,0,0,0,3000000
+2027,Fleet Services - Vehicle Lease/Purch.,Government Operations,0,3000000,0,0,0,15359245,0,0,0,0,0,0,0,0,18359245
 2027,Free Library,Libraries,0,0,0,0,0,78306704,13214187,0,0,0,0,0,0,0,91520891
 2027,Human Relations Commission,Government Operations,0,0,0,0,0,3218273,0,0,0,0,0,0,0,0,3218273
 2027,Human Services,Youth Services,0,0,0,0,0,235110247,787574644,0,0,0,0,0,0,0,1022684891
@@ -43,10 +40,10 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2027,Law,Government Operations,0,2109938,0,217250,0,38530082,0,0,0,0,0,0,4888603,0,45745873
 2027,Licenses & Inspection,Government Operations,0,0,0,503500,0,50582400,0,0,0,0,0,0,0,0,51085900
 2027,Managing Director,Government Operations,0,0,0,0,0,114549794,141740500,0,0,0,0,0,138550,0,256428844
-2027,Managing Director - Citizens Police Oversight Commission,Government Operations,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2027,Managing Director - Clean & Green,Government Operations,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2027,Managing Director - Defenders Association,Government Operations,0,0,0,0,0,69047780,0,0,0,0,0,0,0,0,69047780
-2027,Managing Director - Public Safety,Government Operations,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2027,Managing Director - Citizens Police Oversight Commission,Police,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2027,Managing Director - Clean & Green,Parks & Recreation,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2027,Managing Director - Defenders Association,Courts & the Justice System,0,0,0,0,0,69047780,0,0,0,0,0,0,0,0,69047780
+2027,Managing Director - Public Safety,Courts & the Justice System,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 2027,Mayor - Office of the Chief Administrative Officer,Government Operations,0,0,0,0,0,0,7200000,0,0,0,0,0,0,0,7200000
 2027,Mayor's Office,Government Operations,0,0,0,0,0,13965433,0,0,0,0,0,0,0,0,13965433
 2027,Mural Arts Program,Arts & Culture,0,0,0,0,0,3735498,0,0,0,0,0,0,0,0,3735498
@@ -58,10 +55,10 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2027,Office of Homeless Services,Housing & Homeless Services,0,0,0,0,0,85406938,51028448,0,0,0,0,0,0,0,136435386
 2027,Office of Human Resources,Government Operations,0,0,0,0,0,23017133,0,0,0,0,0,0,0,0,23017133
 2027,Office of Innovation and Technology,Government Operations,0,6386006,0,0,0,132201433,49809281,0,0,0,0,0,46731338,0,235128058
-2027,Office of Innovation and Technology - 911,Government Operations,0,0,0,0,0,27414227,0,0,0,0,0,0,0,0,27414227
+2027,Office of Innovation and Technology - 911,Emergency Services,0,0,0,0,0,27414227,0,0,0,0,0,0,0,0,27414227
 2027,Office of Property Assessment,Government Operations,0,0,0,0,0,21969039,0,0,0,0,0,0,0,0,21969039
 2027,Office of Public Safety,Courts & the Justice System,0,0,0,0,0,64943169,10167676,0,0,0,0,0,0,0,75110845
-2027,Office of Public Safety - Office of Prison Oversight,Government Operations,0,0,0,0,0,1459597,0,0,0,0,0,0,0,0,1459597
+2027,Office of Public Safety - Office of Prison Oversight,Courts & the Justice System,0,0,0,0,0,1459597,0,0,0,0,0,0,0,0,1459597
 2027,Office of Sustainability,Government Operations,0,110873,0,0,0,3163518,3100000,0,0,0,0,0,182874,0,6557265
 2027,Office of the Chief Administrative Officer,Government Operations,0,0,0,0,0,13872909,0,0,0,0,0,0,0,0,13872909
 2027,Office of the Inspector General,Government Operations,0,0,0,0,0,3028387,0,0,0,0,0,0,0,0,3028387
@@ -72,15 +69,14 @@ fiscal_year,department,tag_peoples_budget,acute_care_hospital_fund,aviation_fund
 2027,Procurement,Government Operations,0,0,0,0,0,7949095,0,0,0,0,0,0,104004,0,8053099
 2027,Public Health,Public Health Centers,9854232,0,0,0,0,158590071,222831238,0,0,0,0,0,0,0,391275541
 2027,Public Property,Government Operations,0,0,0,0,0,107476389,0,0,0,0,0,0,5494744,0,112971133
-2027,Public Property - SEPTA Subsidy,Government Operations,0,0,0,0,0,134989000,0,0,0,0,0,0,0,0,134989000
+2027,Public Property - SEPTA Subsidy,Public Transit,0,0,0,0,0,134989000,0,0,0,0,0,0,0,0,134989000
 2027,Public Property - Space Rentals,Government Operations,0,0,0,0,0,62130838,0,0,0,0,0,0,0,0,62130838
-2027,Public Property - Utilities,Government Operations,0,0,0,0,0,37251085,0,0,0,0,0,0,0,0,37251085
-2027,Public Property-Utilities,Government Operations,0,20000000,0,0,0,0,0,0,0,0,0,0,0,0,20000000
+2027,Public Property - Utilities,Government Operations,0,20000000,0,0,0,37251085,0,0,0,0,0,0,0,0,57251085
 2027,Records,Government Operations,0,0,0,0,0,4894634,0,0,0,0,0,0,0,0,4894634
 2027,Register of Wills,Government Operations,0,0,0,0,0,6133147,850000,0,0,0,0,0,0,0,6983147
 2027,Revenue,Government Operations,0,0,0,0,0,33124240,22650000,0,0,0,0,0,21402515,0,77176755
 2027,Sanitation,Trash & Sanitation,0,0,0,0,0,124846422,9205509,0,0,0,0,2972488,0,0,137024419
-2027,Sanitation - Disposal,Government Operations,0,0,0,0,0,65275823,0,0,0,0,0,0,0,0,65275823
+2027,Sanitation - Disposal,Trash & Sanitation,0,0,0,0,0,65275823,0,0,0,0,0,0,0,0,65275823
 2027,Sheriff,Courts & the Justice System,0,0,0,0,0,35775922,0,0,0,0,0,0,0,0,35775922
 2027,Sinking Fund Commission (Debt Service),Government Operations,0,161255892,8000000,0,0,421863877,0,0,0,8262986,16522000,0,290221887,0,906126642
 2027,Streets,Streets,0,0,0,0,12041000,0,62960200,0,0,0,0,36709512,0,0,111710712

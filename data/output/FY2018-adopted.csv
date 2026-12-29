@@ -40,8 +40,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,General Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,2800481
 2018,General Fund,Commerce,Commercial Corridors & Small Businesses,"Materials, Supplies & Equip.",26654
 2018,General Fund,Commerce,Commercial Corridors & Small Businesses,"Contrib., Indemnities & Taxes",500000
-2018,General Fund,Commerce - Convention Center Subsidy,Government Operations,Purchase of Services,15000000
-2018,General Fund,Commerce - Economic Stimulus,Government Operations,Purchase of Services,2794448
+2018,General Fund,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,Purchase of Services,15000000
+2018,General Fund,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,Purchase of Services,2794448
 2018,General Fund,District Attorney,Courts & the Justice System,Personal Services,34686670
 2018,General Fund,District Attorney,Courts & the Justice System,Purchase of Services,2594296
 2018,General Fund,District Attorney,Courts & the Justice System,"Materials, Supplies & Equip.",529521
@@ -51,12 +51,12 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,General Fund,Finance,Government Operations,"Materials, Supplies & Equip.",103109
 2018,General Fund,Finance,Government Operations,"Contrib., Indemnities & Taxes",4400000
 2018,General Fund,Finance,Government Operations,Advances and Other Misc. Payments,50893000
-2018,General Fund,Finance - Community College Subsidy,Government Operations,"Contrib., Indemnities & Taxes",30409207
+2018,General Fund,Finance - Community College Subsidy,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",30409207
 2018,General Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1307799345
-2018,General Fund,Finance - Hero Scholarship Awards,Government Operations,"Contrib., Indemnities & Taxes",25000
+2018,General Fund,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",25000
 2018,General Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",44920000
 2018,General Fund,Finance - Refunds,Government Operations,"Contrib., Indemnities & Taxes",250000
-2018,General Fund,Finance - School District Contribution,Government Operations,"Contrib., Indemnities & Taxes",104348281
+2018,General Fund,Finance - School District Contribution,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",104348281
 2018,General Fund,Finance - Witness Fees,Government Operations,Purchase of Services,171518
 2018,General Fund,Fire,Emergency Services,Personal Services,225242832
 2018,General Fund,Fire,Emergency Services,Purchase of Services,5789667
@@ -185,7 +185,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,General Fund,Public Property,Government Operations,"Materials, Supplies & Equip.",1338535
 2018,General Fund,Public Property,Government Operations,"Contrib., Indemnities & Taxes",0
 2018,General Fund,Public Property,Government Operations,Payments to Other Funds,27554294
-2018,General Fund,Public Property - SEPTA Subsidy,Government Operations,Purchase of Services,82749000
+2018,General Fund,Public Property - SEPTA Subsidy,Public Transit,Purchase of Services,82749000
 2018,General Fund,Public Property - Space Rentals,Government Operations,Purchase of Services,20950268
 2018,General Fund,Public Property - Utilities,Government Operations,Purchase of Services,24655024
 2018,General Fund,Records,Government Operations,Personal Services,3194935
@@ -226,8 +226,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,Water Fund,Water,Government Operations,"Materials, Supplies & Equip.",48934793
 2018,Water Fund,Water,Government Operations,"Contrib., Indemnities & Taxes",600000
 2018,Water Fund,Water,Government Operations,Payments to Other Funds,71000000
-2018,Water Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,122132283
-2018,Water Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",6500000
+2018,Water Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,122132283
+2018,Water Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",6500000
 2018,Water Fund,Revenue,Government Operations,Personal Services,9759200
 2018,Water Fund,Revenue,Government Operations,Purchase of Services,5048100
 2018,Water Fund,Revenue,Government Operations,"Materials, Supplies & Equip.",1428400
@@ -249,7 +249,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,Special Gasoline Tax Fund,Streets,Streets,Purchase of Services,18110424
 2018,Special Gasoline Tax Fund,Streets,Streets,"Materials, Supplies & Equip.",14502076
 2018,Special Gasoline Tax Fund,Streets,Streets,Payments to Other Funds,30000
-2018,Special Gasoline Tax Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
+2018,Special Gasoline Tax Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1000000
 2018,Healthchoices Behavioral Health Revenue Fund,Office of Behavioral Health and Intellectual disAbility,Mental Health & Substance Use Services,Purchase of Services,1298400000
 2018,Healthchoices Behavioral Health Revenue Fund,Department of Public Health - Office of Behavioral Health and Intellectual Disability City of Philadelphia - 16 - City of Philadelphia,Government Operations,Payments to Other Funds,1600000
 2018,Hotel Room Rental Tax Fund,Commerce,Commercial Corridors & Small Businesses,"Contrib., Indemnities & Taxes",70350000
@@ -340,10 +340,10 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,Aviation Fund,Fire Department City of Philadelphia - 22 - City of Philadelphia,Government Operations,Purchase of Services,15000
 2018,Aviation Fund,Fire Department City of Philadelphia - 22 - City of Philadelphia,Government Operations,"Materials, Supplies & Equip.",155900
 2018,Aviation Fund,Fire Department City of Philadelphia - 22 - City of Philadelphia,Government Operations,Payments to Other Funds,23000
-2018,Aviation Fund,Public Property-Utilities,Government Operations,Purchase of Services,26900000
+2018,Aviation Fund,Public Property - Utilities,Government Operations,Purchase of Services,26900000
 2018,Aviation Fund,Finance,Government Operations,Purchase of Services,4146000
-2018,Aviation Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,62129873
-2018,Aviation Fund,Finance-Indemnities,Government Operations,"Contrib., Indemnities & Taxes",2512000
+2018,Aviation Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,62129873
+2018,Aviation Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",2512000
 2018,Aviation Fund,Sinking Fund Commission (Debt Service),Government Operations,Debt Service,159426123
 2018,Aviation Fund,Commerce,Commercial Corridors & Small Businesses,Personal Services,49555783
 2018,Aviation Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,109296196
@@ -358,7 +358,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2018,Community Development Fund,Planning and Development,Housing & Homeless Services,"Materials, Supplies & Equip.",261000
 2018,Community Development Fund,Planning and Development,Housing & Homeless Services,Payments to Other Funds,25000
 2018,Community Development Fund,Licenses & Inspection,Government Operations,Personal Services,514818
-2018,Community Development Fund,Finance-Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,4275040
+2018,Community Development Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,4275040
 2018,Community Development Fund,Finance,Government Operations,Advances and Other Misc. Payments,20000000
 2018,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Personal Services,1140312
 2018,Community Development Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,7945000

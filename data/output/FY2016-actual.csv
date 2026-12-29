@@ -40,8 +40,8 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2016,General Fund,Commerce,Commercial Corridors & Small Businesses,Purchase of Services,1780385
 2016,General Fund,Commerce,Commercial Corridors & Small Businesses,"Materials, Supplies & Equip.",36603
 2016,General Fund,Commerce,Commercial Corridors & Small Businesses,"Contrib., Indemnities & Taxes",500000
-2016,General Fund,Commerce - Convention Center Subsidy,Government Operations,Purchase of Services,15000000
-2016,General Fund,Commerce - Economic Stimulus,Government Operations,Purchase of Services,3294448
+2016,General Fund,Commerce - Convention Center Subsidy,Commercial Corridors & Small Businesses,Purchase of Services,15000000
+2016,General Fund,Commerce - Economic Stimulus,Commercial Corridors & Small Businesses,Purchase of Services,3294448
 2016,General Fund,District Attorney,Courts & the Justice System,Personal Services,32810833
 2016,General Fund,District Attorney,Courts & the Justice System,Purchase of Services,2391233
 2016,General Fund,District Attorney,Courts & the Justice System,"Materials, Supplies & Equip.",491150
@@ -51,12 +51,12 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2016,General Fund,Finance,Government Operations,"Materials, Supplies & Equip.",104341
 2016,General Fund,Finance,Government Operations,"Contrib., Indemnities & Taxes",7601919
 2016,General Fund,Finance,Government Operations,Advances and Other Misc. Payments,0
-2016,General Fund,Finance - Community College Subsidy,Government Operations,"Contrib., Indemnities & Taxes",30309207
+2016,General Fund,Finance - Community College Subsidy,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",30309207
 2016,General Fund,Finance - Employee Benefits,Government Operations,Pers. Svcs.-Emp.Benefits,1181264999
-2016,General Fund,Finance - Hero Scholarship Awards,Government Operations,"Contrib., Indemnities & Taxes",18000
+2016,General Fund,Finance - Hero Scholarship Awards,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",18000
 2016,General Fund,Finance - Indemnities,Government Operations,"Contrib., Indemnities & Taxes",0
 2016,General Fund,Finance - Refunds,Government Operations,"Contrib., Indemnities & Taxes",0
-2016,General Fund,Finance - School District Contribution,Government Operations,"Contrib., Indemnities & Taxes",104184673
+2016,General Fund,Finance - School District Contribution,Schools & Early Childhood Education,"Contrib., Indemnities & Taxes",104184673
 2016,General Fund,Finance - Witness Fees,Government Operations,Purchase of Services,118808
 2016,General Fund,Fire,Emergency Services,Personal Services,219101252
 2016,General Fund,Fire,Emergency Services,Purchase of Services,6615496
@@ -185,7 +185,7 @@ fiscal_year,fund,department,tag_peoples_budget,class,total
 2016,General Fund,Public Property,Government Operations,"Materials, Supplies & Equip.",1304121
 2016,General Fund,Public Property,Government Operations,"Contrib., Indemnities & Taxes",1197256
 2016,General Fund,Public Property,Government Operations,Payments to Other Funds,24176888
-2016,General Fund,Public Property - SEPTA Subsidy,Government Operations,Purchase of Services,74215000
+2016,General Fund,Public Property - SEPTA Subsidy,Public Transit,Purchase of Services,74215000
 2016,General Fund,Public Property - Space Rentals,Government Operations,Purchase of Services,20228737
 2016,General Fund,Public Property - Utilities,Government Operations,Purchase of Services,31611391
 2016,General Fund,Records,Government Operations,Personal Services,2943408
